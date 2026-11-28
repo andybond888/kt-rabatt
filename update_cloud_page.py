@@ -1595,6 +1595,16 @@ def build_b2b_html(payload: Dict[str, Any]) -> str:
   .spend-bar-bg {{ height:6px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin-top:7px; }}
   .spend-bar-fill {{ height:100%; background:#0284c7; border-radius:999px; }}
   .rank-badge {{ display:inline-block; background:#0f172a; color:#fff; font-size:11px; font-weight:800; padding:2px 7px; border-radius:6px; margin-right:5px; }}
+  .mcomp-box {{ background:#fff; border:1px solid #cbd5e1; border-radius:12px; padding:12px; margin-bottom:10px; overflow-x:auto; }}
+  .mcomp-tbl {{ width:100%; border-collapse:collapse; font-size:12.5px; min-width:520px; }}
+  .mcomp-tbl th, .mcomp-tbl td {{ padding:6px 8px; border-bottom:1px solid #e2e8f0; text-align:right; white-space:nowrap; }}
+  .mcomp-tbl th:first-child, .mcomp-tbl td:first-child {{ text-align:left; font-weight:700; position:sticky; left:0; background:#fff; }}
+  .mcomp-tbl thead th {{ background:#f8fafc; color:#334155; font-size:11.5px; font-weight:800; border-bottom:2px solid #cbd5e1; }}
+  .mcomp-tbl thead th:first-child {{ background:#f8fafc; }}
+  .mcomp-tbl tr.mcomp-tot td {{ font-weight:800; background:#f1f5f9; border-top:2px solid #94a3b8; border-bottom:none; }}
+  .mcomp-tbl tr.mcomp-tot td:first-child {{ background:#f1f5f9; }}
+  .mcomp-up {{ color:#b91c1c; font-weight:700; }}
+  .mcomp-dn {{ color:#15803d; font-weight:700; }}
   .unit-toggle {{ border:1px solid #cbd5e1; background:#f1f5f9; color:#0f172a; border-radius:8px; padding:6px 9px; font-size:12.5px; font-weight:800; cursor:pointer; white-space:nowrap; }}
   .unit-toggle:hover {{ background:#e2e8f0; border-color:#94a3b8; }}
   .pack-sub {{ font-size:11.5px; font-weight:700; color:#475569; }}
@@ -1757,10 +1767,14 @@ def build_b2b_html(payload: Dict[str, Any]) -> str:
           <div class="inv-tot-main notranslate" id="spSumMain">0,00 kr</div>
           <div class="inv-tot-sub" id="spSumSub">Beräknar...</div>
         </div>
-        <button id="btnSpVat" class="mini-btn" onclick="toggleVatMode()">Visar: Exkl. moms</button>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <button id="btnSpComp" class="mini-btn active" onclick="spShowComp=!spShowComp;renderSpend()">📅 Månadsjämförelse</button>
+          <button id="btnSpVat" class="mini-btn" onclick="toggleVatMode()">Visar: Exkl. moms</button>
+        </div>
       </div>
       <div class="cat-sum-grid" id="spCatGrid"></div>
     </div>
+    <div id="spMonthComp"></div>
     <div class="filters">
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
         <input id="spQInput" class="search" style="flex:1;min-width:180px" type="search" placeholder="Sök vara, kategori eller grossist..." oninput="renderSpend()">
@@ -2663,6 +2677,7 @@ let spSortMode = 'kr_desc';
 let spOpenHist = {{}};
 let spOpenCats = {{}};
 let spOpenMain = {{}};
+let spShowComp = true;
 
 function switchB2bTab(tab) {{
   curB2bTab = tab === 'spend' ? 'spend' : 'inv';
@@ -2823,6 +2838,70 @@ function renderSpend() {{
   }});
   const mainGroups = Object.values(mainMap).sort((a, b) => b.kr - a.kr);
   const maxMainKr = mainGroups.length ? Math.max(...mainGroups.map(g => g.kr)) : 1;
+
+  // Månadsjämförelse per huvudrubrik
+  const compBtn = document.getElementById('btnSpComp');
+  if (compBtn) compBtn.classList.toggle('active', spShowComp);
+  const compEl = document.getElementById('spMonthComp');
+  if (compEl) {{
+    if (!spShowComp || !months.length) {{
+      compEl.innerHTML = '';
+    }} else {{
+      const compMonths = [...months].sort();
+      const compMap = {{}};
+      const compMonthTots = {{}};
+      compMonths.forEach(m => {{ compMonthTots[m] = 0; }});
+      searched.forEach(o => {{
+        const origCat = o.x.category || 'Övrigt';
+        if (spCat !== 'Alla' && origCat !== spCat) return;
+        const mg = getMainGroup(origCat);
+        if (!compMap[mg]) {{
+          compMap[mg] = {{ name: mg, tot: 0, byM: {{}} }};
+          compMonths.forEach(m => {{ compMap[mg].byM[m] = 0; }});
+        }}
+        (o.x.history || []).forEach(h => {{
+          if (spSups.size && !spSups.has(h.supplier)) return;
+          const ym = String(h.date || '').slice(0, 7);
+          if (!compMap[mg].byM.hasOwnProperty(ym)) return;
+          const hp = showInclVat ? h.price_gross : h.price_net;
+          const lt = Number(showInclVat ? (h.line_gross ?? (Number(h.qty || 0) * hp)) : (h.line_net ?? (Number(h.qty || 0) * hp))) || 0;
+          compMap[mg].byM[ym] += lt;
+          compMap[mg].tot += lt;
+          compMonthTots[ym] += lt;
+        }});
+      }});
+      const compRows = Object.values(compMap).sort((a, b) => b.tot - a.tot);
+      const lastM = compMonths.length >= 2 ? compMonths[compMonths.length - 1] : null;
+      const prevM = compMonths.length >= 2 ? compMonths[compMonths.length - 2] : null;
+      const fmtDelta = (curV, prevV) => {{
+        if (!lastM || !prevM) return '—';
+        if (prevV <= 0 && curV <= 0) return '—';
+        if (prevV <= 0) return '<span class="mcomp-up">Ny</span>';
+        const diff = curV - prevV;
+        const pct = Math.round((diff / prevV) * 100);
+        const sign = diff > 0 ? '+' : '';
+        const cls = diff > 0 ? 'mcomp-up' : (diff < 0 ? 'mcomp-dn' : '');
+        return `<span class="${{cls}}">${{sign}}${{pct}}%</span>`;
+      }};
+      const hdrCols = compMonths.map(m =>
+        `<th style="cursor:pointer;${{spMonth === m ? 'background:#dbeafe;color:#1e40af' : ''}}" title="Klicka för att filtrera på ${{m}}" onclick="spMonth=(spMonth==='${{m}}'?'':'${{m}}');renderSpend()">${{m}}</th>`
+      ).join('');
+      const bodyRows = compRows.map(r => {{
+        const cells = compMonths.map(m => {{
+          const v = r.byM[m] || 0;
+          return `<td>${{v > 0 ? fmtSv(v) + ' kr' : '—'}}</td>`;
+        }}).join('');
+        return `<tr><td>${{esc(r.name)}}</td>${{cells}}<td><b>${{fmtSv(r.tot)}} kr</b></td><td>${{lastM ? fmtDelta(r.byM[lastM] || 0, r.byM[prevM] || 0) : '—'}}</td></tr>`;
+      }}).join('');
+      const totAll = Object.values(compMonthTots).reduce((a, b) => a + b, 0);
+      const totCells = compMonths.map(m => `<td>${{fmtSv(compMonthTots[m] || 0)}} kr</td>`).join('');
+      const totDelta = lastM ? fmtDelta(compMonthTots[lastM] || 0, compMonthTots[prevM] || 0) : '—';
+      compEl.innerHTML = `<div class="mcomp-box">` +
+        `<div style="font-weight:800;font-size:13px;margin-bottom:6px;color:#0f172a">📅 Månadsjämförelse (${{vatLbl}})${{lastM ? ' • Förändring avser ' + prevM + ' → ' + lastM : ''}}</div>` +
+        `<table class="mcomp-tbl"><thead><tr><th>Huvudrubrik</th>${{hdrCols}}<th>Totalt</th><th>${{lastM ? prevM.slice(5) + '→' + lastM.slice(5) : 'Trend'}}</th></tr></thead>` +
+        `<tbody>${{bodyRows}}<tr class="mcomp-tot"><td>TOTALT</td>${{totCells}}<td>${{fmtSv(totAll)}} kr</td><td>${{totDelta}}</td></tr></tbody></table></div>`;
+    }}
+  }}
 
   box.innerHTML = mainGroups.map((mg, mIdx) => {{
     const mgPct = grandKr > 0 ? (mg.kr / grandKr) * 100 : 0;
