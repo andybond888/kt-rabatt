@@ -1,5 +1,6 @@
 {
   "month": "2026-12",
+  "replaced_ids": ["forrad_ol"],
   "rows": [
     {"id": "bb848380e8cd", "quantity": 40},
     {"id": "forrad_oxinnanlar", "name": "Oxinnanlår", "quantity": 3, "unit": "kartong", "history_sources": [{"supplier": "Sinli Trading AB", "article": "10130"}, {"supplier": "CT Food Stockholm AB", "article": "2868"}, {"supplier": "Madam Hong Import Export", "article": "A01191"}, {"supplier": "CN Food Trading Stockholm AB", "description_prefix": "9051 Oxinnanlår"}]},
@@ -33,6 +34,9 @@
     {"id": "forrad_persilja", "name": "Persilja", "quantity": 3, "unit": "st", "history_sources": [{"supplier": "Madam Hong Import Export", "article": "GR821"}, {"supplier": "Nya Greenish AB", "article": "44"}]},
     {"id": "forrad_svartpeppar", "name": "Svartpeppar", "quantity": 11, "unit": "st"},
     {"id": "forrad_chili_i_olja", "name": "Chili i olja", "quantity": 10, "unit": "st", "price": {"net": 59.9, "vat": 6, "supplier": "Axfood Snabbgross AB", "invoice": "61599", "date": "2026-09-12", "article": "044738215909", "basis": "Mae chilipasta i olja, 1 kg", "description_prefix": "MAE PASTA1KG CHILI I OLJA"}},
-    {"id": "forrad_ol", "name": "Öl", "quantity": 42, "unit": "kartong", "history_sources": [{"supplier": "Spendrups Bryggeri AB", "article": "1104201"}, {"supplier": "Spendrups Bryggeri AB", "article": "1105101"}, {"supplier": "Spendrups Bryggeri AB", "article": "1139201"}, {"supplier": "Axfood Snabbgross AB", "article": "7310403060581"}, {"supplier": "Axfood Snabbgross AB", "article": "7310074702377"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "TSI TSINGTAO 64CL"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "GRA GRANGES33CL"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "GRÄ GRÄNGES 33CL"}]}
+    {"id": "forrad_ol_mariestads_old_ox", "name": "Mariestads Old Ox 6,9 % 50 cl", "quantity": 11, "unit": "back", "price": {"net": 463.2, "vat": 25, "supplier": "Spendrups Bryggeri AB", "invoice": "2026218151990", "date": "2026-10-15", "article": "1139201", "basis": "15 flaskor à 50 cl per back"}},
+    {"id": "forrad_ol_norrlands_guld", "name": "Norrlands Guld Export 5,3 % 50 cl", "quantity": 11, "unit": "back", "price": {"net": 401.59, "vat": 25, "supplier": "Spendrups Bryggeri AB", "invoice": "2026218151990", "date": "2026-10-15", "article": "1105101", "basis": "15 flaskor à 50 cl per back"}},
+    {"id": "forrad_ol_mariestads_export", "name": "Mariestads Export 5,3 % 50 cl", "quantity": 10, "unit": "back", "price": {"net": 407.95, "vat": 25, "supplier": "Spendrups Bryggeri AB", "invoice": "2026218151990", "date": "2026-10-15", "article": "1104201", "basis": "15 flaskor à 50 cl per back"}},
+    {"id": "forrad_ol_eriksberg", "name": "Eriksberg 5,3 % 50 cl", "quantity": 10, "unit": "back", "price": {"net": 208.5, "vat": 25, "supplier": "Axfood Snabbgross AB", "invoice": "77362", "date": "2026-09-27", "article": "7310074515267", "basis": "15 flaskor à 50 cl per back", "description_prefix": "ERI ERIKSBER 50CL 5,3% RG"}}
   ]
 }

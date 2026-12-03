@@ -1962,13 +1962,15 @@ function loadInventory() {{
   const defaults = sharedQuantities(inventoryMonth);
   const edits = {{ ...saved?.invQty }};
   ({{ invUnitMode = {{}}, chosenSup = {{}}, customItems = [], inventoryItems = {{}} }} = saved || {{}});
-  if (saved?.sharedMonth !== inventoryMonth) {{
-    for (const id of Object.keys(defaults)) {{
-      delete edits[id];
-      delete inventoryItems[id];
-      delete invUnitMode[id];
-      delete chosenSup[id];
-    }}
+  const replacedIds = sharedInventory?.month === inventoryMonth ? sharedInventory.replaced_ids || [] : [];
+  const staleIds = saved?.sharedMonth !== inventoryMonth
+    ? [...replacedIds, ...Object.keys(defaults)]
+    : replacedIds;
+  for (const id of staleIds) {{
+    delete edits[id];
+    delete inventoryItems[id];
+    delete invUnitMode[id];
+    delete chosenSup[id];
   }}
   invQty = {{ ...defaults, ...edits }};
   return saved;
