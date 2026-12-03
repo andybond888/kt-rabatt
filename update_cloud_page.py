@@ -18,6 +18,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
+if __package__:
+    from .inventory_history import connect_inventory_history
+else:
+    from inventory_history import connect_inventory_history
+
 ROOT_DIR = Path(__file__).resolve().parent
 BASELINES_FILE = ROOT_DIR / "baselines.json"
 PUBLIC_DIR = ROOT_DIR / "public"
@@ -1529,6 +1534,9 @@ setInterval(() => {{ if (!document.hidden) syncFromCloud(false); }}, 5000);
 
 
 def build_b2b_html(payload: Dict[str, Any]) -> str:
+    if "shared_inventory" in payload:
+        inventory = connect_inventory_history(payload["shared_inventory"], payload.get("invoices", {}))
+        payload = {**payload, "shared_inventory": inventory}
     json_blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     return f"""<!doctype html>
 <html lang="sv">
@@ -1864,7 +1872,7 @@ function catalogItems() {{
       }}] : [];
       return {{
         id: row.id, vara: row.name, unit: row.unit, category: 'Inventerade varor',
-        inventory_only: true, shared_row: true, unpriced: !price, suppliers: source, history: []
+        inventory_only: true, shared_row: true, unpriced: !price, suppliers: source, history: row.history || []
       }};
     }})
     : [];
@@ -2596,7 +2604,7 @@ function renderB2B() {{
 
     let histHtml = '';
     if (isH) {{
-      const showAck = !!histShowAck[x.id];
+      const showAck = !x.shared_row && !!histShowAck[x.id];
       const packModeH = isPackMode(x);
       const cumTotals = new Array(histRows.length).fill(0);
       const cumPrices = new Array(histRows.length).fill(0);
@@ -2625,7 +2633,7 @@ function renderB2B() {{
       const totalHistLbl = (showAck && totalHistQ > 0)
         ? ` • Totalt: ${{esc(fmtSingleUnit(totalHistQ))}}${{totalHistKr > 0 ? ' • ' + fmtSv(totalHistKr) + ' kr' : ''}}`
         : '';
-      const ackBtn = `<button class="mini-btn" style="padding:2px 7px;font-size:11px;margin-left:6px" onclick="toggleHistAck('${{x.id}}')">${{showAck ? 'Dölj ack.' : '📊 Visa ack.'}}</button>`;
+      const ackBtn = x.shared_row ? '' : `<button class="mini-btn" style="padding:2px 7px;font-size:11px;margin-left:6px" onclick="toggleHistAck('${{x.id}}')">${{showAck ? 'Dölj ack.' : '📊 Visa ack.'}}</button>`;
       const supPillsHtml = allCardSups.length > 1
         ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 4px">` + allCardSups.map(sn => {{
             const on = !historySuppliers.size || historySuppliers.has(sn);
@@ -2648,7 +2656,7 @@ function renderB2B() {{
           const cq = cumTotals[idx] || 0;
           const ckr = cumPrices[idx] || 0;
           const qtyText = rq > 0
-            ? (showAck ? `${{esc(fmtSingleUnit(rq))}} • Ack: ${{esc(fmtSingleUnit(cq))}}${{ckr > 0 ? ' (' + fmtSv(ckr) + ' kr)' : ''}}` : `${{esc(fmtSingleUnit(rq))}}`)
+            ? (x.shared_row ? `${{fmtQtySv(rq)}} ${{esc(h.unit)}}` : showAck ? `${{esc(fmtSingleUnit(rq))}} • Ack: ${{esc(fmtSingleUnit(cq))}}${{ckr > 0 ? ' (' + fmtSv(ckr) + ' kr)' : ''}}` : `${{esc(fmtSingleUnit(rq))}}`)
             : '';
           const unitSub = packModeH
             ? `${{fmtSv(hp * Number(x.pack_qty))}} kr/${{esc(x.pack_unit)}}`

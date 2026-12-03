@@ -32,7 +32,7 @@
     {"id": "forrad_gurkmeja", "name": "Gurkmeja", "quantity": 5, "unit": "st"},
     {"id": "forrad_persilja", "name": "Persilja", "quantity": 3, "unit": "st"},
     {"id": "forrad_svartpeppar", "name": "Svartpeppar", "quantity": 11, "unit": "st"},
-    {"id": "forrad_chili_i_olja", "name": "Chili i olja", "quantity": 10, "unit": "st", "price": {"net": 59.9, "vat": 6, "supplier": "Axfood Snabbgross AB", "invoice": "61599", "date": "2026-09-12", "article": "044738215909", "basis": "Mae chilipasta i olja, 1 kg"}},
+    {"id": "forrad_chili_i_olja", "name": "Chili i olja", "quantity": 10, "unit": "st", "price": {"net": 59.9, "vat": 6, "supplier": "Axfood Snabbgross AB", "invoice": "61599", "date": "2026-09-12", "article": "044738215909", "basis": "Mae chilipasta i olja, 1 kg", "description_prefix": "MAE PASTA1KG CHILI I OLJA"}},
     {"id": "forrad_ol", "name": "Öl", "quantity": 42, "unit": "kartong"}
   ]
 }
