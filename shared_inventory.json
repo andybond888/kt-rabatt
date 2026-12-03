@@ -3,6 +3,8 @@
   "replaced_ids": ["forrad_ol"],
   "rows": [
     {"id": "bb848380e8cd", "quantity": 40},
+    {"id": "7d91d6d5aeb7", "quantity": 120},
+    {"id": "b8f8de746f26", "quantity": 540},
     {"id": "forrad_oxinnanlar", "name": "Oxinnanlår", "quantity": 3, "unit": "kartong", "history_sources": [{"supplier": "Sinli Trading AB", "article": "10130"}, {"supplier": "CT Food Stockholm AB", "article": "2868"}, {"supplier": "Madam Hong Import Export", "article": "A01191"}, {"supplier": "CN Food Trading Stockholm AB", "description_prefix": "9051 Oxinnanlår"}]},
     {"id": "forrad_baby_beef", "name": "Baby Beef Brasilien", "quantity": 1, "unit": "kartong", "history_sources": [{"supplier": "Madam Hong Import Export", "article": "D01031"}]},
     {"id": "forrad_entrecote", "name": "Entrecôte", "quantity": 1, "unit": "kartong", "history_sources": [{"supplier": "CN Food Trading Stockholm AB", "article": "1037"}, {"supplier": "Madam Hong Import Export", "article": "A01291"}, {"supplier": "Madam Hong Import Export", "article": "A01008"}, {"supplier": "Madam Hong Import Export", "article": "D01823"}]},

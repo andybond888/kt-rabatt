@@ -26,6 +26,7 @@ else:
 ROOT_DIR = Path(__file__).resolve().parent
 BASELINES_FILE = ROOT_DIR / "baselines.json"
 PUBLIC_DIR = ROOT_DIR / "public"
+SHARED_STORE = ['https://gexlvtootcsqyypvxfsy.supabase.co/rest/v1/shared_shopping_list', 'sb_publishable_MmjmtFAK1jIeVtayakbNFg_nxM4W1T3', 're1e475f9']
 
 
 def parse_sv_float(val: Any) -> float:
@@ -667,6 +668,8 @@ def build_html(payload: Dict[str, Any]) -> str:
 </div>
 
 <script>
+{(ROOT_DIR / "shared_state.js").read_text(encoding="utf-8")}
+const sharedStore = createSharedStore(...{json.dumps(SHARED_STORE)});
 const DATA = {json_blob};
 let activeCat = 'Alla';
 let activeStores = new Set();
@@ -742,22 +745,17 @@ function buildPickCtrlHtml(key, pQty) {{
     : `<button class="pick-btn" onclick="changePickQty('${{key}}', 1)">+ Lägg till</button>`;
 }}
 
-const SB_URL = 'https://gexlvtootcsqyypvxfsy.supabase.co/rest/v1/shared_shopping_list';
-const SB_KEY = 'sb_publishable_MmjmtFAK1jIeVtayakbNFg_nxM4W1T3';
-const SB_LIST_ID = 're1e475f9';
-let sbSaving = false;
+let sbPending = 0;
+let shopWrites = Promise.resolve();
 let lastSyncedJson = '';
 
 async function syncFromCloud(initial) {{
-  if (sbSaving) return;
+  if (sbPending) return;
   try {{
-    const resp = await fetch(`${{SB_URL}}?list_id=eq.${{SB_LIST_ID}}&select=items`, {{
-      headers: {{ 'apikey': SB_KEY, 'Authorization': 'Bearer ' + SB_KEY }}
-    }});
-    if (!resp.ok) return;
-    const rows = await resp.json();
-    if (!rows || !rows[0] || typeof rows[0].items !== 'object') return;
-    const remoteItems = rows[0].items || {{}};
+    const row = await sharedStore.read();
+    if (sbPending) return;
+    const remoteItems = {{ ...row.items }};
+    delete remoteItems[inventoryStoreKey];
     const remoteJson = JSON.stringify(remoteItems);
     if (remoteJson !== lastSyncedJson) {{
       lastSyncedJson = remoteJson;
@@ -781,23 +779,21 @@ async function syncFromCloud(initial) {{
   }} catch(e) {{}}
 }}
 
-async function pushPickedToCloud() {{
-  sbSaving = true;
-  const payload = JSON.stringify(picked);
-  lastSyncedJson = payload;
-  try {{
-    await fetch(`${{SB_URL}}?list_id=eq.${{SB_LIST_ID}}`, {{
-      method: 'PATCH',
-      headers: {{
-        'apikey': SB_KEY,
-        'Authorization': 'Bearer ' + SB_KEY,
-        'Content-Type': 'application/json',
-        'Prefer': 'return=minimal'
-      }},
-      body: JSON.stringify({{ items: picked, updated_at: new Date().toISOString() }})
-    }});
-  }} catch(e) {{}}
-  sbSaving = false;
+function pushPickedToCloud() {{
+  const selection = {{ ...picked }};
+  sbPending++;
+  shopWrites = shopWrites.then(async () => {{
+    try {{
+      await sharedStore.update(items => Object.hasOwn(items, inventoryStoreKey)
+        ? {{ ...selection, [inventoryStoreKey]: items[inventoryStoreKey] }}
+        : selection);
+      lastSyncedJson = JSON.stringify(selection);
+    }} catch(e) {{
+      lastSyncedJson = '';
+    }} finally {{
+      sbPending--;
+    }}
+  }});
 }}
 
 function changePickQty(key, delta) {{
@@ -1822,6 +1818,8 @@ def build_b2b_html(payload: Dict[str, Any]) -> str:
   </div>
 </div>
 <script>
+{(ROOT_DIR / "shared_state.js").read_text(encoding="utf-8")}
+const sharedStore = createSharedStore(...{json.dumps(SHARED_STORE)});
 const B2B = {json_blob};
 let activeCat = 'Alla';
 const activeSuppliers = new Set();
@@ -1882,7 +1880,7 @@ function catalogItems() {{
 function allItems() {{
   const items = catalogItems();
   const ids = new Set(items.map(x => x.id));
-  return [...items, ...Object.values(inventoryItems).filter(x => !ids.has(x.id))];
+  return [...items, ...Object.values(inventoryItems).filter(x => invQty[x.id] > 0 && !ids.has(x.id))];
 }}
 
 function getUnitPrices(x) {{
@@ -2003,14 +2001,15 @@ function showInventoryMonth() {{
   inventoryItems = {{}};
   try {{
     const saved = loadInventory();
-    inventoryStatus(sharedInventory?.month === inventoryMonth
-      ? 'Gemensam inventering publicerad · egna ändringar sparas i den här webbläsaren'
-      : saved ? 'Sparat i den här webbläsaren' : 'Sparas automatiskt i den här webbläsaren');
+    inventoryStatus(cloudLoaded ? 'Delad inventering · sparad för alla'
+      : saved ? 'Visar sparade mängder medan delad inventering hämtas …'
+      : 'Hämtar delad inventering …');
   }} catch(e) {{
     inventoryStatus('Kunde inte läsa inventeringen i den här webbläsaren.', true);
   }}
   renderB2B();
   updateSummaryBar();
+  if (cloudLoaded) renderSharedStock();
 }}
 
 function changeInventoryMonth(input) {{
@@ -2023,6 +2022,7 @@ function changeInventoryMonth(input) {{
   url.searchParams.set('month', inventoryMonth);
   history.replaceState(null, '', url);
   showInventoryMonth();
+  syncSharedInventory();
 }}
 
 function saveInventory(month) {{
@@ -2041,9 +2041,6 @@ function saveInventory(month) {{
 function saveInv() {{
   try {{
     saveInventory(inventoryMonth);
-    inventoryStatus(sharedInventory?.month === inventoryMonth
-      ? 'Egna ändringar sparade i den här webbläsaren'
-      : 'Sparat i den här webbläsaren');
   }} catch(e) {{
     inventoryStatus('Kunde inte spara inventeringen i den här webbläsaren.', true);
   }}
@@ -2100,7 +2097,14 @@ function onQtyInput(id, rawVal) {{
   const baseV = Number.isFinite(v) && v > 0 ? toBaseQty(x, v) : 0;
   setInventoryQty(id, baseV);
   saveInv();
+  queueStockChange({{ kind: 'set', item: id, quantity: baseV }});
   updateCardInPlace(id);
+}}
+
+function finishQtyInput(id, input) {{
+  const item = allItems().find(row => row.id === id);
+  if (item) input.value = getDisplayQty(item, invQty[id]) || '';
+  if (onlyStock && !(invQty[id] > 0)) renderB2B();
 }}
 
 function stepQty(id, delta) {{
@@ -2113,6 +2117,7 @@ function stepQty(id, delta) {{
   const inp = document.getElementById('qinp_' + id);
   if (inp) inp.value = nextDisp > 0 ? String(nextDisp) : '';
   saveInv();
+  queueStockChange({{ kind: 'delta', item: id, quantity: delta * (isPackMode(x) ? x.pack_qty : 1) }});
   updateCardInPlace(id);
   if (onlyStock && nextBase === 0) renderB2B();
 }}
@@ -2246,6 +2251,7 @@ function addCustomItem() {{
   document.getElementById('cPrice').value = '';
   document.getElementById('customForm').classList.remove('open');
   saveInv();
+  queueStockChange({{ kind: 'add', item: id, product: newItem, quantity: Number(invQty[id] || 0) }});
   renderB2B();
 }}
 
@@ -2253,14 +2259,16 @@ function deleteCustomItem(id) {{
   customItems = customItems.filter(x => x.id !== id);
   setInventoryQty(id, 0);
   saveInv();
+  queueStockChange({{ kind: 'delete', item: id, quantity: 0 }});
   renderB2B();
 }}
 
 function clearInventory() {{
-  if (!confirm(`Vill du nollställa förrådsmängderna för ${{inventoryMonth}}?`)) return;
+  if (!confirm(`Vill du nollställa den gemensamma förrådsmängden för ${{inventoryMonth}} för alla?`)) return;
   invQty = {{}};
   inventoryItems = {{}};
   saveInv();
+  queueStockChange({{ kind: 'clear' }});
   renderB2B();
 }}
 
@@ -2709,7 +2717,7 @@ function renderB2B() {{
         <div class="inv-ctrl">
           <span class="inv-lbl">I förråd:</span>
           <button class="step-btn notranslate" onclick="stepQty('${{x.id}}', -1)">−</button>
-          <input id="qinp_${{x.id}}" class="qty-inp notranslate" type="number" step="any" min="0" inputmode="decimal" placeholder="0" value="${{dispQ > 0 ? dispQ : ''}}" oninput="onQtyInput('${{x.id}}', this.value)">
+          <input id="qinp_${{x.id}}" class="qty-inp notranslate" type="number" step="any" min="0" inputmode="decimal" placeholder="0" value="${{dispQ > 0 ? dispQ : ''}}" oninput="onQtyInput('${{x.id}}', this.value)" onblur="finishQtyInput('${{x.id}}', this)">
           ${{unitCtrlHtml}}
           <button class="step-btn notranslate" onclick="stepQty('${{x.id}}', 1)">+</button>
           <span id="lval_${{x.id}}" class="line-val notranslate ${{curQ > 0 && !x.unpriced ? 'show' : ''}}">${{curQ > 0 && !x.unpriced ? '= ' + fmtSv(curQ * inventoryUnitPrice) + ' kr' : ''}}</span>
@@ -3086,10 +3094,12 @@ function renderSpend() {{
   }}
 }})();
 
+{(ROOT_DIR / "b2b_shared_inventory.js").read_text(encoding="utf-8")}
 let migrationFailed = false;
 try {{ migrateInventory(); }} catch(e) {{ migrationFailed = true; }}
 showInventoryMonth();
 if (migrationFailed) inventoryStatus('Kunde inte föra över den tidigare inventeringen.', true);
+startSharedInventory();
 window.addEventListener('storage', e => {{
   if (e.storageArea === localStorage && (e.key === inventoryPrefix + inventoryMonth || e.key === null)) showInventoryMonth();
 }});
