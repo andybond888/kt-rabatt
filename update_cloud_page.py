@@ -1826,8 +1826,8 @@ const currentMonth = new Intl.DateTimeFormat('sv-SE', {{
 }}).format(new Date());
 const monthPattern = /^[0-9]{{4}}-(0[1-9]|1[0-2])$/;
 const requestedMonth = new URLSearchParams(location.search).get('month') || '';
-let inventoryMonth = monthPattern.test(requestedMonth) ? requestedMonth : currentMonth;
 const sharedInventory = B2B.shared_inventory;
+let inventoryMonth = monthPattern.test(requestedMonth) ? requestedMonth : (sharedInventory?.month || currentMonth);
 let onlyStock = sharedInventory?.month === inventoryMonth;
 let invQty = {{}};
 let invUnitMode = {{}};
