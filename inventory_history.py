@@ -7,7 +7,7 @@ def connect_inventory_history(inventory: dict[str, Any], invoices: dict[str, Any
     inventory_rows = []
     for row in inventory["rows"]:
         price = row.get("price")
-        sources = [price] if price else row.get("history_sources", [])
+        sources = [*(row.get("history_sources") or []), *([price] if price else [])]
         if not sources:
             inventory_rows.append(row)
             continue
