@@ -1818,7 +1818,6 @@ const B2B = {json_blob};
 let activeCat = 'Alla';
 const activeSuppliers = new Set();
 let openHist = {{}};
-let onlyStock = false;
 let showInclVat = false;
 
 const inventoryPrefix = 'kt_b2b_inventory:';
@@ -1828,6 +1827,8 @@ const currentMonth = new Intl.DateTimeFormat('sv-SE', {{
 const monthPattern = /^[0-9]{{4}}-(0[1-9]|1[0-2])$/;
 const requestedMonth = new URLSearchParams(location.search).get('month') || '';
 let inventoryMonth = monthPattern.test(requestedMonth) ? requestedMonth : currentMonth;
+const sharedInventory = B2B.shared_inventory;
+let onlyStock = sharedInventory?.month === inventoryMonth;
 let invQty = {{}};
 let invUnitMode = {{}};
 let histShowAck = {{}};
@@ -1852,7 +1853,13 @@ function fmtSv(n) {{
 }}
 
 function catalogItems() {{
-  return [...customItems, ...(B2B.items || [])];
+  const unpricedRows = sharedInventory?.month === inventoryMonth
+    ? sharedInventory.rows.filter(row => row.name).map(row => ({{
+      id: row.id, vara: row.name, unit: row.unit, category: 'Inventerade varor',
+      inventory_only: true, unpriced: true, suppliers: [], history: []
+    }}))
+    : [];
+  return [...customItems, ...unpricedRows, ...(B2B.items || [])];
 }}
 
 function allItems() {{
@@ -1871,6 +1878,7 @@ function visibleSuppliers(x) {{
 }}
 
 function getCatalogPrices(x, sups = x.suppliers || []) {{
+  if (x.unpriced) return {{ gross: null, net: null, avgG: null, avgN: null, supName: '' }};
   let sObj = null;
   if (chosenSup[x.id]) sObj = sups.find(s => s.grossist === chosenSup[x.id]);
   if (!sObj && x.latest_supplier) sObj = sups.find(s => s.grossist === x.latest_supplier);
@@ -1913,9 +1921,10 @@ function captureInventoryItem(x) {{
   const prices = visible.length ? getCatalogPrices(x, visible) : getCatalogPrices(x);
   inventoryItems[x.id] = {{
     id: x.id, vara: x.vara, category: x.category, unit: x.unit,
+    unpriced: x.unpriced,
     pack_qty: x.pack_qty || null, pack_unit: x.pack_unit || null,
     latest_supplier: prices.supName, latest_date: x.latest_date, prices,
-    suppliers: [{{ grossist: prices.supName, latest_net: prices.net, latest_gross: prices.gross }}]
+    suppliers: x.unpriced ? [] : [{{ grossist: prices.supName, latest_net: prices.net, latest_gross: prices.gross }}]
   }};
 }}
 
@@ -1925,9 +1934,25 @@ function inventoryStatus(message, error = false) {{
   el.classList.toggle('error', error);
 }}
 
+function sharedQuantities(month) {{
+  if (sharedInventory?.month !== month) return {{}};
+  return Object.fromEntries(sharedInventory.rows.map(row => [row.id, row.quantity]));
+}}
+
 function loadInventory() {{
   const saved = JSON.parse(localStorage.getItem(inventoryPrefix + inventoryMonth));
-  ({{ invQty = {{}}, invUnitMode = {{}}, chosenSup = {{}}, customItems = [], inventoryItems = {{}} }} = saved || {{}});
+  const defaults = sharedQuantities(inventoryMonth);
+  const edits = {{ ...saved?.invQty }};
+  ({{ invUnitMode = {{}}, chosenSup = {{}}, customItems = [], inventoryItems = {{}} }} = saved || {{}});
+  if (saved?.sharedMonth !== inventoryMonth) {{
+    for (const id of Object.keys(defaults)) {{
+      delete edits[id];
+      delete inventoryItems[id];
+      delete invUnitMode[id];
+      delete chosenSup[id];
+    }}
+  }}
+  invQty = {{ ...defaults, ...edits }};
   return saved;
 }}
 
@@ -1939,21 +1964,28 @@ function migrateInventory() {{
     chosenSup = JSON.parse(localStorage.getItem('kt_b2b_chosen_sup')) || {{}};
     customItems = JSON.parse(localStorage.getItem('kt_b2b_custom_items')) || [];
     catalogItems().forEach(x => {{ if (invQty[x.id] > 0) captureInventoryItem(x); }});
-    if (Object.keys(invQty).length || Object.keys(chosenSup).length || customItems.length) saveInventory(currentMonth);
+    if (Object.keys(invQty).length || Object.keys(chosenSup).length || customItems.length) {{
+      const defaults = sharedQuantities(currentMonth);
+      invQty = {{ ...invQty, ...defaults }};
+      for (const id of Object.keys(defaults)) delete inventoryItems[id];
+      saveInventory(currentMonth);
+    }}
   }}
   localStorage.setItem(marker, '1');
 }}
 
 function showInventoryMonth() {{
   document.getElementById('invMonth').value = inventoryMonth;
-  invQty = {{}};
+  invQty = sharedQuantities(inventoryMonth);
   invUnitMode = {{}};
   chosenSup = {{}};
   customItems = [];
   inventoryItems = {{}};
   try {{
     const saved = loadInventory();
-    inventoryStatus(saved ? 'Sparat i den här webbläsaren' : 'Sparas automatiskt i den här webbläsaren');
+    inventoryStatus(sharedInventory?.month === inventoryMonth
+      ? 'Gemensam inventering publicerad · egna ändringar sparas i den här webbläsaren'
+      : saved ? 'Sparat i den här webbläsaren' : 'Sparas automatiskt i den här webbläsaren');
   }} catch(e) {{
     inventoryStatus('Kunde inte läsa inventeringen i den här webbläsaren.', true);
   }}
@@ -1967,6 +1999,7 @@ function changeInventoryMonth(input) {{
     return;
   }}
   inventoryMonth = input.value;
+  onlyStock = sharedInventory?.month === inventoryMonth;
   const url = new URL(location.href);
   url.searchParams.set('month', inventoryMonth);
   history.replaceState(null, '', url);
@@ -1974,13 +2007,24 @@ function changeInventoryMonth(input) {{
 }}
 
 function saveInventory(month) {{
-  localStorage.setItem(inventoryPrefix + month, JSON.stringify({{ invQty, invUnitMode, chosenSup, customItems, inventoryItems }}));
+  const defaults = sharedQuantities(month);
+  const edits = {{ ...invQty }};
+  for (const [id, quantity] of Object.entries(defaults)) {{
+    const localQuantity = invQty[id] ?? 0;
+    if (localQuantity === quantity) delete edits[id];
+    else edits[id] = localQuantity;
+  }}
+  localStorage.setItem(inventoryPrefix + month, JSON.stringify({{
+    invQty: edits, invUnitMode, chosenSup, customItems, inventoryItems, sharedMonth: month
+  }}));
 }}
 
 function saveInv() {{
   try {{
     saveInventory(inventoryMonth);
-    inventoryStatus('Sparat i den här webbläsaren');
+    inventoryStatus(sharedInventory?.month === inventoryMonth
+      ? 'Egna ändringar sparade i den här webbläsaren'
+      : 'Sparat i den här webbläsaren');
   }} catch(e) {{
     inventoryStatus('Kunde inte spara inventeringen i den här webbläsaren.', true);
   }}
@@ -2002,12 +2046,17 @@ function setInventoryQty(id, quantity) {{
 
 function updateSummaryBar() {{
   let cnt = 0;
+  let unpricedCount = 0;
   let totGross = 0;
   let totNet = 0;
   allItems().forEach(x => {{
     const q = Number(invQty[x.id] || 0);
     if (q > 0) {{
       cnt += 1;
+      if (x.unpriced) {{
+        unpricedCount += 1;
+        return;
+      }}
       const p = getUnitPrices(x);
       totGross += q * p.gross;
       totNet += q * p.net;
@@ -2019,7 +2068,7 @@ function updateSummaryBar() {{
   const otherLbl = showInclVat ? 'exkl. moms' : 'inkl. moms';
   document.getElementById('invTotMain').textContent = `📦 Förrådsvärde: ${{fmtSv(mainVal)}} kr (${{mainLbl}})`;
   document.getElementById('invTotSub').textContent =
-    `${{cnt}} varor i förrådet • ${{fmtSv(otherVal)}} kr ${{otherLbl}}`;
+    `${{cnt}} rader i förrådet • ${{fmtSv(otherVal)}} kr ${{otherLbl}}${{unpricedCount ? ' • ' + unpricedCount + ' utan pris' : ''}}`;
   const btnStock = document.getElementById('btnOnlyStock');
   btnStock.textContent = onlyStock ? `← Visa alla varor` : `📦 Visa förrådslista (${{cnt}})`;
   document.getElementById('btnVatMode').textContent = showInclVat ? 'Visar: Inkl. moms' : 'Visar: Exkl. moms';
@@ -2104,7 +2153,7 @@ function updateCardInPlace(id) {{
   }}
   const lvEl = document.getElementById('lval_' + id);
   if (lvEl) {{
-    if (q > 0) {{
+    if (q > 0 && !x.unpriced) {{
       lvEl.textContent = `= ${{fmtSv(q * uPrice)}} kr`;
       lvEl.classList.add('show');
     }} else {{
@@ -2214,6 +2263,10 @@ function copyInventoryReport() {{
   const lines = [`📦 LAGERINVENTERING (${{inventoryMonth}})`, '----------------------------------------'];
   counted.forEach(x => {{
     const q = Number(invQty[x.id]);
+    if (x.unpriced) {{
+      lines.push(`• ${{x.vara}}: ${{formatQtySummary(x, q)}}`);
+      return;
+    }}
     const p = getUnitPrices(x);
     const lG = q * p.gross;
     const lN = q * p.net;
@@ -2244,6 +2297,10 @@ function exportInventoryCsv() {{
   let totG = 0, totN = 0;
   counted.forEach(x => {{
     const q = Number(invQty[x.id]);
+    if (x.unpriced) {{
+      rows.push([x.vara, x.category || '', '', '', '', String(q).replace('.', ','), x.unit, '', '', '', '']);
+      return;
+    }}
     const p = getUnitPrices(x);
     const lN = q * p.net;
     const lG = q * p.gross;
@@ -2611,7 +2668,7 @@ function renderB2B() {{
             : ''
         }}</span>`
       : `<span class="unit-pill notranslate">${{esc(x.unit)}}</span>`;
-    const priceMainHtml = packMode
+    const priceMainHtml = x.unpriced ? '' : packMode
       ? `<div class="p-main notranslate">${{fmtSv(mainPrice * Number(x.pack_qty))}} kr/${{esc(x.pack_unit)}}</div><div class="p-avg notranslate">à ${{fmtQtySv(x.pack_qty)}} ${{esc(x.unit)}}</div>`
       : `<div class="p-main notranslate">${{fmtSv(mainPrice)}} kr/${{esc(x.unit)}}</div>${{x.inventory_only ? '' : `<div class="p-avg notranslate">Snitt: ${{fmtSv(avgPrice)}} kr/${{esc(x.unit)}}</div>`}}`;
 
@@ -2629,14 +2686,14 @@ function renderB2B() {{
           ${{delBtn}}
         </div>
         <div class="title">${{esc(x.vara)}}</div>
-        ${{supHtml}}
+        ${{x.unpriced ? '' : supHtml}}
         <div class="inv-ctrl">
           <span class="inv-lbl">I förråd:</span>
           <button class="step-btn notranslate" onclick="stepQty('${{x.id}}', -1)">−</button>
           <input id="qinp_${{x.id}}" class="qty-inp notranslate" type="number" step="any" min="0" inputmode="decimal" placeholder="0" value="${{dispQ > 0 ? dispQ : ''}}" oninput="onQtyInput('${{x.id}}', this.value)">
           ${{unitCtrlHtml}}
           <button class="step-btn notranslate" onclick="stepQty('${{x.id}}', 1)">+</button>
-          <span id="lval_${{x.id}}" class="line-val notranslate ${{curQ > 0 ? 'show' : ''}}">${{curQ > 0 ? '= ' + fmtSv(curQ * inventoryUnitPrice) + ' kr' : ''}}</span>
+          <span id="lval_${{x.id}}" class="line-val notranslate ${{curQ > 0 && !x.unpriced ? 'show' : ''}}">${{curQ > 0 && !x.unpriced ? '= ' + fmtSv(curQ * inventoryUnitPrice) + ' kr' : ''}}</span>
         </div>
         ${{histHtml}}
       </div>
@@ -2644,7 +2701,7 @@ function renderB2B() {{
         <div>
           ${{priceMainHtml}}
         </div>
-        <button class="hist-btn ${{isH ? 'open' : ''}}" onclick="toggleHist('${{x.id}}')">📈 Historik (${{histCount}})</button>
+        ${{x.unpriced ? '' : `<button class="hist-btn ${{isH ? 'open' : ''}}" onclick="toggleHist('${{x.id}}')">📈 Historik (${{histCount}})</button>`}}
       </div>
     </div>`;
   }}).join('');
@@ -3050,6 +3107,9 @@ def main() -> None:
     if b2b_file.exists():
         import shutil
         b2b_payload = json.loads(b2b_file.read_text(encoding="utf-8"))
+        shared_inventory = b2b_file.with_name("shared_inventory.json")
+        if shared_inventory.exists():
+            b2b_payload["shared_inventory"] = json.loads(shared_inventory.read_text(encoding="utf-8"))
         b2b_dir = slug_dir / "b2b"
         b2b_dir.mkdir(parents=True, exist_ok=True)
         (b2b_dir / "index.html").write_text(build_b2b_html(b2b_payload), encoding="utf-8")
