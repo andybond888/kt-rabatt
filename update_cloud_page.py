@@ -1828,7 +1828,7 @@ const monthPattern = /^[0-9]{{4}}-(0[1-9]|1[0-2])$/;
 const requestedMonth = new URLSearchParams(location.search).get('month') || '';
 const sharedInventory = B2B.shared_inventory;
 let inventoryMonth = monthPattern.test(requestedMonth) ? requestedMonth : (sharedInventory?.month || currentMonth);
-let onlyStock = sharedInventory?.month === inventoryMonth;
+let onlyStock = false;
 let invQty = {{}};
 let invUnitMode = {{}};
 let histShowAck = {{}};
@@ -1999,7 +1999,6 @@ function changeInventoryMonth(input) {{
     return;
   }}
   inventoryMonth = input.value;
-  onlyStock = sharedInventory?.month === inventoryMonth;
   const url = new URL(location.href);
   url.searchParams.set('month', inventoryMonth);
   history.replaceState(null, '', url);
