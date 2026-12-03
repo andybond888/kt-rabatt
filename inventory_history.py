@@ -1,28 +1,41 @@
-"""Kopplar förrådets prissatta artiklar till publicerade fakturarader."""
+"""Kopplar förrådsrader till tidigare köp utan att ändra inventeringspriset."""
 
 from typing import Any
 
 
 def connect_inventory_history(inventory: dict[str, Any], invoices: dict[str, Any]) -> dict[str, Any]:
-    invoices_by_supplier: dict[str, list[dict[str, Any]]] = {}
-    for invoice in invoices.values():
-        invoices_by_supplier.setdefault(invoice["supplier"], []).append(invoice)
-
     inventory_rows = []
     for row in inventory["rows"]:
         price = row.get("price")
-        if not price:
+        sources = [price] if price else row.get("history_sources", [])
+        if not sources:
             inventory_rows.append(row)
             continue
-        article = price["article"].casefold()
-        description_prefix = price.get("description_prefix", "").casefold()
+
+        articles_by_supplier: dict[str, set[str]] = {}
+        prefixes_by_supplier: dict[str, list[tuple[str, bool]]] = {}
+        for source in sources:
+            supplier = source["supplier"]
+            article = source.get("article", "").casefold()
+            prefix = source.get("description_prefix", "").casefold()
+            if article:
+                articles_by_supplier.setdefault(supplier, set()).add(article)
+            if prefix:
+                prefixes_by_supplier.setdefault(supplier, []).append((prefix, bool(article)))
+
         history = []
-        for invoice in invoices_by_supplier.get(price["supplier"], []):
+        for invoice in invoices.values():
+            supplier = invoice["supplier"]
+            articles = articles_by_supplier.get(supplier, ())
+            prefixes = prefixes_by_supplier.get(supplier, ())
+            if not articles and not prefixes:
+                continue
             for line in invoice["lines"]:
                 article_no = line.get("article_no", "").casefold()
                 description = line["desc"]
-                matches_sku = article_no == article or (
-                    not article_no and description_prefix and description.casefold().startswith(description_prefix)
+                matches_sku = article_no in articles or any(
+                    (not fallback_only or not article_no) and description.casefold().startswith(prefix)
+                    for prefix, fallback_only in prefixes
                 )
                 if not matches_sku or line["total_net"] <= 0:
                     continue

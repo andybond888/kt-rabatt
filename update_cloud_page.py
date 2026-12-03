@@ -2583,7 +2583,7 @@ function renderB2B() {{
     const histCount = totalPurchases > histRows.length
       ? `${{histRows.length}} av ${{totalPurchases}}`
       : String(histRows.length);
-    const histTitle = historySuppliers.size === 1
+    const histTitle = x.unpriced ? 'Tidigare inköp · förpackning ej bekräftad' : historySuppliers.size === 1
       ? `Prishistorik för ${{esc([...historySuppliers][0])}}`
       : 'Prishistorik';
 
@@ -2718,7 +2718,7 @@ function renderB2B() {{
         <div>
           ${{priceMainHtml}}
         </div>
-        ${{x.unpriced ? '' : `<button class="hist-btn ${{isH ? 'open' : ''}}" onclick="toggleHist('${{x.id}}')">📈 Historik (${{histCount}})</button>`}}
+        ${{x.unpriced && !(x.history || []).length ? '' : `<button class="hist-btn ${{isH ? 'open' : ''}}" onclick="toggleHist('${{x.id}}')">📈 Historik (${{histCount}})</button>`}}
       </div>
     </div>`;
   }}).join('');

@@ -2,15 +2,15 @@
   "month": "2026-12",
   "rows": [
     {"id": "bb848380e8cd", "quantity": 40},
-    {"id": "forrad_oxinnanlar", "name": "Oxinnanlår", "quantity": 3, "unit": "kartong"},
-    {"id": "forrad_baby_beef", "name": "Baby Beef Brasilien", "quantity": 1, "unit": "kartong"},
-    {"id": "forrad_entrecote", "name": "Entrecôte", "quantity": 1, "unit": "kartong"},
-    {"id": "forrad_flaskkarre", "name": "Fläskkarré", "quantity": 3, "unit": "kartong"},
-    {"id": "forrad_flaskkotlett", "name": "Fläskkotlett", "quantity": 2, "unit": "kartong"},
-    {"id": "forrad_biff_polen", "name": "Biff från Polen", "quantity": 1, "unit": "kartong"},
-    {"id": "forrad_sasbas", "name": "Såsbas olja", "quantity": 16, "unit": "kartong"},
-    {"id": "forrad_matolja", "name": "Matolja", "quantity": 83, "unit": "kartong"},
-    {"id": "forrad_friteringsolja", "name": "Friteringsolja", "quantity": 3, "unit": "kartong"},
+    {"id": "forrad_oxinnanlar", "name": "Oxinnanlår", "quantity": 3, "unit": "kartong", "history_sources": [{"supplier": "Sinli Trading AB", "article": "10130"}, {"supplier": "CT Food Stockholm AB", "article": "2868"}, {"supplier": "Madam Hong Import Export", "article": "A01191"}, {"supplier": "CN Food Trading Stockholm AB", "description_prefix": "9051 Oxinnanlår"}]},
+    {"id": "forrad_baby_beef", "name": "Baby Beef Brasilien", "quantity": 1, "unit": "kartong", "history_sources": [{"supplier": "Madam Hong Import Export", "article": "D01031"}]},
+    {"id": "forrad_entrecote", "name": "Entrecôte", "quantity": 1, "unit": "kartong", "history_sources": [{"supplier": "CN Food Trading Stockholm AB", "article": "1037"}, {"supplier": "Madam Hong Import Export", "article": "A01291"}, {"supplier": "Madam Hong Import Export", "article": "A01008"}, {"supplier": "Madam Hong Import Export", "article": "D01823"}]},
+    {"id": "forrad_flaskkarre", "name": "Fläskkarré", "quantity": 3, "unit": "kartong", "history_sources": [{"supplier": "Madam Hong Import Export", "article": "A01017"}, {"supplier": "CT Food Stockholm AB", "article": "2835-1"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "DAN FLÄSKKARRÉ"}]},
+    {"id": "forrad_flaskkotlett", "name": "Fläskkotlett", "quantity": 2, "unit": "kartong", "history_sources": [{"supplier": "Sinli Trading AB", "article": "2014"}, {"supplier": "Madam Hong Import Export", "article": "A01016"}]},
+    {"id": "forrad_biff_polen", "name": "Biff från Polen", "quantity": 1, "unit": "kartong", "history_sources": [{"supplier": "Sinli Trading AB", "article": "101111"}]},
+    {"id": "forrad_sasbas", "name": "Såsbas olja", "quantity": 16, "unit": "kartong", "history_sources": [{"supplier": "Axfood Snabbgross AB", "description_prefix": "GAS SASBAS 10L"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "GAS SÅSBAS 10L"}]},
+    {"id": "forrad_matolja", "name": "Matolja", "quantity": 83, "unit": "kartong", "history_sources": [{"supplier": "Sinli Trading AB", "article": "9014"}, {"supplier": "Madam Hong Import Export", "article": "A04018"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "GAS OLJA 10L RAPS"}]},
+    {"id": "forrad_friteringsolja", "name": "Friteringsolja", "quantity": 3, "unit": "kartong", "history_sources": [{"supplier": "Madam Hong Import Export", "article": "A04018"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "GAS OLJA 10L RAPS"}]},
     {"id": "forrad_sushiingefara", "name": "Sushiingefära", "quantity": 6, "unit": "kartong", "price": {"net": 170, "vat": 6, "supplier": "Sinli Trading AB", "invoice": "1355263", "date": "2026-10-09", "article": "6010", "basis": "Gari, 10 × 1 kg"}},
     {"id": "forrad_persikor", "name": "Persikor", "quantity": 5, "unit": "kartong", "price": {"net": 279, "vat": 6, "supplier": "CN Food Trading Stockholm AB", "invoice": "32778", "date": "2026-09-30", "article": "9115", "basis": "Persikohalvor Svan, fakturans à-pris före gratiskartongen"}},
     {"id": "forrad_ananas", "name": "Ananas", "quantity": 2, "unit": "kartong", "price": {"net": 287.4, "vat": 6, "supplier": "Madam Hong Import Export", "invoice": "F167147", "date": "2026-10-30", "article": "V07005", "basis": "Ananasbitar i sockerlag, 6 × 3 kg"}},
@@ -30,9 +30,9 @@
     {"id": "forrad_vitlok", "name": "Vitlök", "quantity": 5, "unit": "st", "price": {"net": 59.9, "vat": 6, "supplier": "Madam Hong Import Export", "invoice": "F166402", "date": "2026-10-23", "article": "N06070", "basis": "Skalad vitlök, 1 kg per påse"}},
     {"id": "forrad_curry", "name": "Curry", "quantity": 3, "unit": "st", "price": {"net": 78.9, "vat": 6, "supplier": "Madam Hong Import Export", "invoice": "F167147", "date": "2026-10-30", "article": "T05046", "basis": "Panang currypasta Nittaya, 1 kg"}},
     {"id": "forrad_gurkmeja", "name": "Gurkmeja", "quantity": 5, "unit": "st"},
-    {"id": "forrad_persilja", "name": "Persilja", "quantity": 3, "unit": "st"},
+    {"id": "forrad_persilja", "name": "Persilja", "quantity": 3, "unit": "st", "history_sources": [{"supplier": "Madam Hong Import Export", "article": "GR821"}, {"supplier": "Nya Greenish AB", "article": "44"}]},
     {"id": "forrad_svartpeppar", "name": "Svartpeppar", "quantity": 11, "unit": "st"},
     {"id": "forrad_chili_i_olja", "name": "Chili i olja", "quantity": 10, "unit": "st", "price": {"net": 59.9, "vat": 6, "supplier": "Axfood Snabbgross AB", "invoice": "61599", "date": "2026-09-12", "article": "044738215909", "basis": "Mae chilipasta i olja, 1 kg", "description_prefix": "MAE PASTA1KG CHILI I OLJA"}},
-    {"id": "forrad_ol", "name": "Öl", "quantity": 42, "unit": "kartong"}
+    {"id": "forrad_ol", "name": "Öl", "quantity": 42, "unit": "kartong", "history_sources": [{"supplier": "Spendrups Bryggeri AB", "article": "1104201"}, {"supplier": "Spendrups Bryggeri AB", "article": "1105101"}, {"supplier": "Spendrups Bryggeri AB", "article": "1139201"}, {"supplier": "Axfood Snabbgross AB", "article": "7310403060581"}, {"supplier": "Axfood Snabbgross AB", "article": "7310074702377"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "TSI TSINGTAO 64CL"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "GRA GRANGES33CL"}, {"supplier": "Axfood Snabbgross AB", "description_prefix": "GRÄ GRÄNGES 33CL"}]}
   ]
 }
