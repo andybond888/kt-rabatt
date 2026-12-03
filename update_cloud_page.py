@@ -1853,13 +1853,22 @@ function fmtSv(n) {{
 }}
 
 function catalogItems() {{
-  const unpricedRows = sharedInventory?.month === inventoryMonth
-    ? sharedInventory.rows.filter(row => row.name).map(row => ({{
-      id: row.id, vara: row.name, unit: row.unit, category: 'Inventerade varor',
-      inventory_only: true, unpriced: true, suppliers: [], history: []
-    }}))
+  const inventoryRows = sharedInventory?.month === inventoryMonth
+    ? sharedInventory.rows.filter(row => row.name).map(row => {{
+      const price = row.price;
+      const gross = price ? Math.round((price.net * (1 + price.vat / 100) + 1e-9) * 100) / 100 : null;
+      const source = price ? [{{
+        grossist: price.supplier, artikel: `Faktura ${{price.invoice}} · ${{price.article}}`,
+        forp: price.basis, datum: price.date,
+        latest_net: price.net, latest_gross: gross, avg_net: price.net, avg_gross: gross
+      }}] : [];
+      return {{
+        id: row.id, vara: row.name, unit: row.unit, category: 'Inventerade varor',
+        inventory_only: true, shared_row: true, unpriced: !price, suppliers: source, history: []
+      }};
+    }})
     : [];
-  return [...customItems, ...unpricedRows, ...(B2B.items || [])];
+  return [...customItems, ...inventoryRows, ...(B2B.items || [])];
 }}
 
 function allItems() {{
@@ -1869,6 +1878,7 @@ function allItems() {{
 }}
 
 function getUnitPrices(x) {{
+  if (x.shared_row) return getCatalogPrices(x);
   return inventoryItems[x.id]?.prices || getCatalogPrices(x);
 }}
 
