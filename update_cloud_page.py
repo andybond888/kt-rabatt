@@ -2363,6 +2363,7 @@ function matchesQuery(x, q) {{
   if (!q) return true;
   if ((x.vara || '').toLowerCase().includes(q)) return true;
   if ((x.category || '').toLowerCase().includes(q)) return true;
+  if ((x.pack_unit || x.unit || '').toLowerCase().includes(q)) return true;
   if ((x.suppliers || []).some(s => s.grossist.toLowerCase().includes(q) || (s.artikel || '').toLowerCase().includes(q))) return true;
   if ((x.history || []).some(h => (h.artikel || '').toLowerCase().includes(q))) return true;
   return false;
@@ -2612,7 +2613,7 @@ function renderB2B() {{
       : `<span class="unit-pill notranslate">${{esc(x.unit)}}</span>`;
     const priceMainHtml = packMode
       ? `<div class="p-main notranslate">${{fmtSv(mainPrice * Number(x.pack_qty))}} kr/${{esc(x.pack_unit)}}</div><div class="p-avg notranslate">à ${{fmtQtySv(x.pack_qty)}} ${{esc(x.unit)}}</div>`
-      : `<div class="p-main notranslate">${{fmtSv(mainPrice)}} kr/${{esc(x.unit)}}</div><div class="p-avg notranslate">Snitt: ${{fmtSv(avgPrice)}} kr/${{esc(x.unit)}}</div>`;
+      : `<div class="p-main notranslate">${{fmtSv(mainPrice)}} kr/${{esc(x.unit)}}</div>${{x.inventory_only ? '' : `<div class="p-avg notranslate">Snitt: ${{fmtSv(avgPrice)}} kr/${{esc(x.unit)}}</div>`}}`;
 
     const spendTot = sortMode === 'spend_desc' ? accumulatedSpend(x, activeSuppliers) : 0;
     const spendTagHtml = (sortMode === 'spend_desc' && spendTot > 0)
@@ -2710,7 +2711,7 @@ function spendItemStats(x) {{
 }}
 
 function renderSpend() {{
-  const items = B2B.items || [];
+  const items = (B2B.items || []).filter(x => !x.inventory_only);
   const q = (document.getElementById('spQInput').value || '').trim().toLowerCase();
   const vatLbl = showInclVat ? 'inkl. moms' : 'exkl. moms';
   document.getElementById('btnSpVat').textContent = showInclVat ? 'Visar: Inkl. moms' : 'Visar: Exkl. moms';
