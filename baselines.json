@@ -1079,12 +1079,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 18.5,
-          "unit": "L"
-        },
-        {
           "date": "2026-09-25",
           "supplier": "Axfood Snabbgross AB",
           "price_net": 14.99,
@@ -1125,6 +1119,12 @@
           "supplier": "Sinli Trading AB",
           "price_net": 17.2,
           "unit": "L"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 18.5,
+          "unit": "L"
         }
       ]
     },
@@ -1133,28 +1133,10 @@
       "category": "Ris",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 8.95,
-      "record_price": 8.95,
+      "our_best_price": 9.99,
+      "record_price": 9.99,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-24",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 8.95,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 8.95,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-18",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 9.95,
-          "unit": "kg"
-        },
         {
           "date": "2026-09-15",
           "supplier": "Madam Hong Import Export",
@@ -1184,6 +1166,18 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 11.5,
           "unit": "kg"
+        },
+        {
+          "date": "2026-08-14",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 11.95,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-07-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 11.95,
+          "unit": "kg"
         }
       ]
     },
@@ -1196,30 +1190,6 @@
       "record_price": 13.95,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.95,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.95,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.95,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.95,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-31",
           "supplier": "Madam Hong Import Export",
@@ -1243,6 +1213,24 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 14.45,
           "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 14.45,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-15",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 14.45,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-26",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 14.45,
+          "unit": "kg"
         }
       ]
     },
@@ -1255,12 +1243,6 @@
       "record_price": 5.59,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 8.95,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
@@ -1302,6 +1284,12 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 8.95,
           "unit": "kg"
+        },
+        {
+          "date": "2026-08-28",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 8.95,
+          "unit": "kg"
         }
       ]
     },
@@ -1314,18 +1302,6 @@
       "record_price": 9.49,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-10",
-          "supplier": "Lidl Rågsved",
-          "price_net": 41.32,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 10.36,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
@@ -1361,6 +1337,18 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 10.76,
           "unit": "kg"
+        },
+        {
+          "date": "2026-08-10",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 10.76,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-07-28",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 9.96,
+          "unit": "kg"
         }
       ]
     },
@@ -1369,34 +1357,10 @@
       "category": "Fisk & Skaldjur",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 125.0,
+      "our_best_price": 111.0,
       "record_price": 84.86,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-09",
-          "supplier": "Magnussons Fisk AB",
-          "price_net": 125.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-01",
-          "supplier": "Magnussons Fisk AB",
-          "price_net": 121.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-23",
-          "supplier": "Magnussons Fisk AB",
-          "price_net": 117.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-16",
-          "supplier": "Magnussons Fisk AB",
-          "price_net": 111.0,
-          "unit": "kg"
-        },
         {
           "date": "2026-11-11",
           "supplier": "Magnussons Fisk AB",
@@ -1420,6 +1384,30 @@
           "supplier": "Magnussons Fisk AB",
           "price_net": 113.0,
           "unit": "kg"
+        },
+        {
+          "date": "2026-10-19",
+          "supplier": "Magnussons Fisk AB",
+          "price_net": 115.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-14",
+          "supplier": "Magnussons Fisk AB",
+          "price_net": 115.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-12",
+          "supplier": "Magnussons Fisk AB",
+          "price_net": 111.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-08",
+          "supplier": "Matdax Högdalen",
+          "price_net": 84.86,
+          "unit": "kg"
         }
       ]
     },
@@ -1433,51 +1421,51 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-02",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 130.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-02",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 106.12,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-25",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 1566.0,
-          "unit": "fp"
-        },
-        {
-          "date": "2026-11-25",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 130.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-25",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 106.12,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 135.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-18",
+          "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
-          "price_net": 281.25,
+          "price_net": 98.75,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-26",
+          "supplier": "Magnussons Fisk AB",
+          "price_net": 186.25,
           "unit": "st"
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-10-13",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 145.83,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
-          "price_net": 135.0,
+          "price_net": 130.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "CN Food Trading Stockholm AB",
+          "price_net": 131.12,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-23",
+          "supplier": "CN Food Trading Stockholm AB",
+          "price_net": 111.12,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-23",
+          "supplier": "CN Food Trading Stockholm AB",
+          "price_net": 132.38,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-23",
+          "supplier": "CN Food Trading Stockholm AB",
+          "price_net": 131.12,
           "unit": "kg"
         }
       ]
@@ -1487,16 +1475,10 @@
       "category": "Fisk & Skaldjur",
       "unit": "st",
       "yield_pct": 100.0,
-      "our_best_price": 1.2,
-      "record_price": 1.2,
+      "our_best_price": 1.28,
+      "record_price": 1.26,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-10-27",
-          "supplier": "Sinli Trading AB",
-          "price_net": 1.2,
-          "unit": "st"
-        },
         {
           "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
@@ -1523,15 +1505,9 @@
       "unit": "kg",
       "yield_pct": 80.0,
       "our_best_price": 68.43,
-      "record_price": 58.9,
+      "record_price": 68.43,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-24",
-          "supplier": "Mat Dax Högdalen",
-          "price_net": 58.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-08",
           "supplier": "Matdax Högdalen",
@@ -1581,56 +1557,56 @@
       "category": "Kött & Fågel",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 42.9,
-      "record_price": 42.9,
+      "our_best_price": 45.9,
+      "record_price": 45.9,
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-11",
+          "date": "2026-10-31",
           "supplier": "Madam Hong Import Export",
           "price_net": 46.5,
           "unit": "kg"
         },
         {
-          "date": "2026-12-02",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 42.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 43.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 42.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-25",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 42.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 42.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
+          "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 46.5,
           "unit": "kg"
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-10-23",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 46.5,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-20",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 46.5,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-13",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 46.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
           "price_net": 45.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-07",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 46.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 46.0,
           "unit": "kg"
         }
       ]
@@ -1644,12 +1620,6 @@
       "record_price": 44.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-06",
-          "supplier": "Sinli Trading AB",
-          "price_net": 47.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
@@ -1675,16 +1645,10 @@
       "category": "Kött & Fågel",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 24.9,
+      "our_best_price": 19.9,
       "record_price": 19.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-17",
-          "supplier": "CT Food Stockholm AB",
-          "price_net": 24.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-09-29",
           "supplier": "CT Food Stockholm AB",
@@ -1704,46 +1668,10 @@
       "category": "Kött & Fågel",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 118.0,
-      "record_price": 114.0,
+      "our_best_price": 116.9,
+      "record_price": 116.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-30",
-          "supplier": "ICA Supermarket",
-          "price_net": 177.29,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "ICA Supermarket",
-          "price_net": 178.05,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "ICA Supermarket",
-          "price_net": 161.48,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-18",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 126.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-18",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 114.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-17",
-          "supplier": "CT Food Stockholm AB",
-          "price_net": 145.0,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
@@ -1755,6 +1683,42 @@
           "supplier": "CN Food Trading Stockholm AB",
           "price_net": 118.9,
           "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "CN Food Trading Stockholm AB",
+          "price_net": 118.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-29",
+          "supplier": "CT Food Stockholm AB",
+          "price_net": 145.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 116.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-15",
+          "supplier": "CT Food Stockholm AB",
+          "price_net": 145.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "CT Food Stockholm AB",
+          "price_net": 145.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-28",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 128.9,
+          "unit": "kg"
         }
       ]
     },
@@ -1763,56 +1727,56 @@
       "category": "Kött & Fågel",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 84.0,
-      "record_price": 84.0,
+      "our_best_price": 86.9,
+      "record_price": 85.0,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 85.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 85.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 85.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 85.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 84.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 86.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-06",
-          "supplier": "Sinli Trading AB",
-          "price_net": 84.0,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 86.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-23",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 86.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-20",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 86.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-07",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 86.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 86.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 86.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-25",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 86.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 85.0,
           "unit": "kg"
         }
       ]
@@ -1826,24 +1790,6 @@
       "record_price": 34.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 44.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-06",
-          "supplier": "Sinli Trading AB",
-          "price_net": 44.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Sinli Trading AB",
-          "price_net": 44.0,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
@@ -1873,6 +1819,24 @@
           "supplier": "Sinli Trading AB",
           "price_net": 42.0,
           "unit": "kg"
+        },
+        {
+          "date": "2026-08-19",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 45.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-17",
+          "supplier": "Sinli Trading AB",
+          "price_net": 39.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-10",
+          "supplier": "Sinli Trading AB",
+          "price_net": 39.0,
+          "unit": "kg"
         }
       ]
     },
@@ -1885,36 +1849,6 @@
       "record_price": 25.54,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 32.11,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 32.11,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 32.11,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 32.11,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 32.11,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
@@ -1932,6 +1866,36 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 32.11,
           "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "CN Food Trading Stockholm AB",
+          "price_net": 25.54,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 32.11,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-28",
+          "supplier": "Sinli Trading AB",
+          "price_net": 28.78,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-25",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 32.11,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-07",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 32.11,
+          "unit": "kg"
         }
       ]
     },
@@ -1940,22 +1904,10 @@
       "category": "Fryst & Halvfabrikat",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 69.83,
+      "our_best_price": 60.83,
       "record_price": 59.83,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 86.5,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-17",
-          "supplier": "CT Food Stockholm AB",
-          "price_net": 69.83,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-31",
           "supplier": "Madam Hong Import Export",
@@ -1991,6 +1943,18 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 60.83,
           "unit": "kg"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "CT Food Stockholm AB",
+          "price_net": 69.83,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 59.83,
+          "unit": "kg"
         }
       ]
     },
@@ -2003,18 +1967,6 @@
       "record_price": 5.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 5.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 5.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-31",
           "supplier": "Madam Hong Import Export",
@@ -2050,6 +2002,18 @@
           "supplier": "Nya Greenish AB",
           "price_net": 6.67,
           "unit": "kg"
+        },
+        {
+          "date": "2026-08-24",
+          "supplier": "Nya Greenish AB",
+          "price_net": 6.67,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-11",
+          "supplier": "Nya Greenish AB",
+          "price_net": 6.67,
+          "unit": "kg"
         }
       ]
     },
@@ -2058,57 +2022,57 @@
       "category": "Frukt & Grönt",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 8.9,
+      "our_best_price": 9.4,
       "record_price": 7.0,
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-11",
+          "date": "2026-10-31",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 18.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-23",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 19.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-23",
           "supplier": "Madam Hong Import Export",
           "price_net": 12.9,
           "unit": "kg"
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-10-13",
           "supplier": "Madam Hong Import Export",
-          "price_net": 22.9,
+          "price_net": 19.9,
           "unit": "kg"
         },
         {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 12.9,
+          "date": "2026-10-12",
+          "supplier": "Nya Greenish AB",
+          "price_net": 20.0,
           "unit": "kg"
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-10-12",
+          "supplier": "Nya Greenish AB",
+          "price_net": 8.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-07",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 10.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 21.9,
           "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 12.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 21.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 12.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-17",
-          "supplier": "ICA Supermarket",
-          "price_net": 1.66,
-          "unit": "st"
         }
       ]
     },
@@ -2121,18 +2085,6 @@
       "record_price": 57.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-02",
-          "supplier": "ICA Supermarket",
-          "price_net": 27.92,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 59.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-23",
           "supplier": "Madam Hong Import Export",
@@ -2175,42 +2127,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 25.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 25.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 27.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 27.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-17",
-          "supplier": "ICA Supermarket",
-          "price_net": 25.09,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 29.9,
-          "unit": "kg"
-        },
-        {
           "date": "2026-10-31",
           "supplier": "Madam Hong Import Export",
           "price_net": 25.9,
@@ -2221,6 +2137,42 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 25.9,
           "unit": "kg"
+        },
+        {
+          "date": "2026-10-23",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 28.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-13",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 21.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-12",
+          "supplier": "Nya Greenish AB",
+          "price_net": 22.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 23.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 20.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 23.9,
+          "unit": "kg"
         }
       ]
     },
@@ -2229,56 +2181,56 @@
       "category": "Frukt & Grönt",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 28.9,
-      "record_price": 15.9,
+      "our_best_price": 25.9,
+      "record_price": 16.0,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 28.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 27.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 23.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 27.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 29.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 15.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 29.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 25.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-23",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 31.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-23",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 22.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-12",
+          "supplier": "Nya Greenish AB",
+          "price_net": 34.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-12",
+          "supplier": "Nya Greenish AB",
+          "price_net": 24.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 25.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 24.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 28.9,
           "unit": "kg"
         }
       ]
@@ -2289,39 +2241,9 @@
       "unit": "kg",
       "yield_pct": 100.0,
       "our_best_price": 10.0,
-      "record_price": 6.51,
+      "record_price": 9.33,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-18",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 13.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
@@ -2329,13 +2251,43 @@
           "unit": "kg"
         },
         {
-          "date": "2026-10-24",
-          "supplier": "Lidl Rågsved",
-          "price_net": 6.51,
+          "date": "2026-10-23",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 13.9,
           "unit": "kg"
         },
         {
-          "date": "2026-10-23",
+          "date": "2026-10-12",
+          "supplier": "Nya Greenish AB",
+          "price_net": 10.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-07",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 13.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 13.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 13.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-25",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 13.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
           "supplier": "Madam Hong Import Export",
           "price_net": 13.9,
           "unit": "kg"
@@ -2348,27 +2300,9 @@
       "unit": "kg",
       "yield_pct": 100.0,
       "our_best_price": 31.9,
-      "record_price": 29.9,
+      "record_price": 31.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 31.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 29.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-24",
-          "supplier": "Lidl Rågsved",
-          "price_net": 224.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-23",
           "supplier": "Madam Hong Import Export",
@@ -2398,6 +2332,24 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 31.9,
           "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 31.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-07",
+          "supplier": "Nya Greenish AB",
+          "price_net": 41.67,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "Nya Greenish AB",
+          "price_net": 38.33,
+          "unit": "kg"
         }
       ]
     },
@@ -2410,36 +2362,6 @@
       "record_price": 29.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 38.33,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 38.33,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 38.33,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 38.33,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 38.33,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
@@ -2457,6 +2379,36 @@
           "supplier": "Nya Greenish AB",
           "price_net": 43.33,
           "unit": "kg"
+        },
+        {
+          "date": "2026-10-09",
+          "supplier": "Sinli Trading AB",
+          "price_net": 38.33,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-04",
+          "supplier": "Lidl Rågsved",
+          "price_net": 74.72,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 38.33,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-18",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 38.33,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 38.33,
+          "unit": "kg"
         }
       ]
     },
@@ -2470,51 +2422,51 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-11",
+          "date": "2026-10-31",
           "supplier": "Madam Hong Import Export",
           "price_net": 11.77,
           "unit": "st"
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 11.77,
           "unit": "st"
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-10-23",
           "supplier": "Madam Hong Import Export",
           "price_net": 11.77,
           "unit": "st"
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-10-13",
           "supplier": "Madam Hong Import Export",
           "price_net": 11.77,
           "unit": "st"
         },
         {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 12.23,
+          "date": "2026-10-12",
+          "supplier": "Nya Greenish AB",
+          "price_net": 10.0,
           "unit": "st"
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-10-08",
+          "supplier": "Matdax Högdalen",
+          "price_net": 4.72,
+          "unit": "st"
+        },
+        {
+          "date": "2026-10-04",
+          "supplier": "Lidl Rågsved",
+          "price_net": 5.26,
+          "unit": "st"
+        },
+        {
+          "date": "2026-09-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 11.77,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 11.77,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-06",
-          "supplier": "Sinli Trading AB",
-          "price_net": 12.05,
           "unit": "st"
         }
       ]
@@ -2528,36 +2480,6 @@
       "record_price": 31.96,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 31.96,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 31.96,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 31.96,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 31.96,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 31.96,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
@@ -2575,6 +2497,36 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 31.96,
           "unit": "kg"
+        },
+        {
+          "date": "2026-09-25",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 31.96,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 31.96,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-07",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 31.96,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 31.96,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-28",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 31.96,
+          "unit": "kg"
         }
       ]
     },
@@ -2587,24 +2539,6 @@
       "record_price": 16.06,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-02",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 16.06,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-25",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 16.06,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Sinli Trading AB",
-          "price_net": 20.5,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-23",
           "supplier": "Madam Hong Import Export",
@@ -2634,6 +2568,24 @@
           "supplier": "Sinli Trading AB",
           "price_net": 16.06,
           "unit": "kg"
+        },
+        {
+          "date": "2026-09-25",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 20.28,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-18",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 20.28,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-07",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 20.28,
+          "unit": "kg"
         }
       ]
     },
@@ -2642,40 +2594,10 @@
       "category": "Såser & Konserver",
       "unit": "L",
       "yield_pct": 100.0,
-      "our_best_price": 29.97,
-      "record_price": 29.97,
+      "our_best_price": 30.31,
+      "record_price": 30.31,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 29.97,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 29.97,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-20",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 30.31,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 28.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 30.31,
-          "unit": "L"
-        },
         {
           "date": "2026-10-23",
           "supplier": "Madam Hong Import Export",
@@ -2693,6 +2615,36 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 30.31,
           "unit": "L"
+        },
+        {
+          "date": "2026-09-18",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 30.31,
+          "unit": "L"
+        },
+        {
+          "date": "2026-09-15",
+          "supplier": "CT Food Stockholm AB",
+          "price_net": 31.0,
+          "unit": "L"
+        },
+        {
+          "date": "2026-08-28",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 30.31,
+          "unit": "L"
+        },
+        {
+          "date": "2026-08-14",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 30.31,
+          "unit": "L"
+        },
+        {
+          "date": "2026-07-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 30.31,
+          "unit": "L"
         }
       ]
     },
@@ -2706,42 +2658,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 57.25,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 57.25,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 57.25,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 69.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 105.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 43.9,
-          "unit": "kg"
-        },
-        {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 78.9,
@@ -2751,6 +2667,42 @@
           "date": "2026-10-23",
           "supplier": "Madam Hong Import Export",
           "price_net": 25.5,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-18",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 25.5,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-12",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 44.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-12",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 44.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-08",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 67.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-08",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 67.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 78.9,
           "unit": "kg"
         }
       ]
@@ -2768,12 +2720,6 @@
           "date": "2026-10-31",
           "supplier": "Madam Hong Import Export",
           "price_net": 35.71,
-          "unit": "L"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Sinli Trading AB",
-          "price_net": 18.28,
           "unit": "L"
         },
         {
@@ -2811,6 +2757,12 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 47.37,
           "unit": "L"
+        },
+        {
+          "date": "2026-07-29",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 25.62,
+          "unit": "L"
         }
       ]
     },
@@ -2841,24 +2793,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 17.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-06",
-          "supplier": "Sinli Trading AB",
-          "price_net": 17.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Sinli Trading AB",
-          "price_net": 17.0,
-          "unit": "kg"
-        },
-        {
           "date": "2026-10-09",
           "supplier": "Sinli Trading AB",
           "price_net": 17.0,
@@ -2887,6 +2821,12 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 21.0,
           "unit": "kg"
+        },
+        {
+          "date": "2026-07-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 21.0,
+          "unit": "kg"
         }
       ]
     },
@@ -2899,18 +2839,6 @@
       "record_price": 1.73,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-19",
-          "supplier": "Sinli Trading AB",
-          "price_net": 72.9,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-18",
-          "supplier": "Willys Älvsjö",
-          "price_net": 4.71,
-          "unit": "st"
-        },
         {
           "date": "2026-10-12",
           "supplier": "Nya Greenish AB",
@@ -2946,6 +2874,12 @@
           "supplier": "Nya Greenish AB",
           "price_net": 2.25,
           "unit": "st"
+        },
+        {
+          "date": "2026-07-27",
+          "supplier": "Matgrossen Högdalen",
+          "price_net": 1.73,
+          "unit": "st"
         }
       ]
     },
@@ -2955,55 +2889,55 @@
       "unit": "st",
       "yield_pct": 100.0,
       "our_best_price": 4.95,
-      "record_price": 3.74,
+      "record_price": 3.8,
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-11-29",
-          "supplier": "Lidl",
-          "price_net": 3.74,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-29",
-          "supplier": "Lidl Rågsved",
-          "price_net": 3.74,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-29",
-          "supplier": "Lidl Rågsved",
-          "price_net": 3.74,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Lidl Rågsved",
-          "price_net": 3.74,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-22",
-          "supplier": "Lidl",
-          "price_net": 3.74,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-22",
-          "supplier": "Lidl",
-          "price_net": 3.74,
-          "unit": "st"
-        },
-        {
           "date": "2026-10-10",
           "supplier": "Lidl Rågsved",
           "price_net": 4.25,
           "unit": "st"
         },
         {
-          "date": "2026-10-10",
+          "date": "2026-08-31",
           "supplier": "Lidl Rågsved",
           "price_net": 4.25,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "Lidl Rågsved",
+          "price_net": 4.2,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-30",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 4.95,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-30",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 3.8,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-30",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 3.8,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-30",
+          "supplier": "Lidl Rågsved",
+          "price_net": 4.2,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-29",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 4.95,
           "unit": "st"
         }
       ]
@@ -3027,12 +2961,6 @@
       "record_price": 0.53,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-04",
-          "supplier": "ÖoB",
-          "price_net": 0.53,
-          "unit": "st"
-        },
         {
           "date": "2026-09-25",
           "supplier": "Axfood Snabbgross AB",
@@ -3157,24 +3085,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-11-30",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 78.99,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 78.99,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-12",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 78.99,
-          "unit": "kg"
-        },
-        {
           "date": "2026-10-31",
           "supplier": "Madam Hong Import Export",
           "price_net": 78.99,
@@ -3200,6 +3110,24 @@
         },
         {
           "date": "2026-09-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 78.99,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-25",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 78.99,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 78.99,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-31",
           "supplier": "Madam Hong Import Export",
           "price_net": 78.99,
           "unit": "kg"
@@ -3293,28 +3221,10 @@
       "category": "Frukt & Grönt",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 18.33,
-      "record_price": 18.33,
+      "our_best_price": 26.0,
+      "record_price": 20.0,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-02",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 18.33,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-02",
-          "supplier": "ICA Supermarket",
-          "price_net": 17.35,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 24.9,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-23",
           "supplier": "Madam Hong Import Export",
@@ -3344,6 +3254,24 @@
           "supplier": "Madam Hong Import Export",
           "price_net": 39.9,
           "unit": "kg"
+        },
+        {
+          "date": "2026-08-31",
+          "supplier": "Nya Greenish AB",
+          "price_net": 29.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-18",
+          "supplier": "Nya Greenish AB",
+          "price_net": 23.0,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-11",
+          "supplier": "Nya Greenish AB",
+          "price_net": 20.0,
+          "unit": "kg"
         }
       ]
     },
@@ -3362,28 +3290,10 @@
       "category": "Kaffe",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 129.44,
+      "our_best_price": 127.39,
       "record_price": 125.58,
       "ref_source": "butik",
       "history": [
-        {
-          "date": "2026-10-31",
-          "supplier": "Willys Älvsjö",
-          "price_net": 135.6,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-24",
-          "supplier": "Lidl Rågsved",
-          "price_net": 197.83,
-          "unit": "st"
-        },
-        {
-          "date": "2026-10-10",
-          "supplier": "Lidl Rågsved",
-          "price_net": 112.92,
-          "unit": "st"
-        },
         {
           "date": "2026-10-10",
           "supplier": "Lidl Rågsved",
@@ -3421,40 +3331,10 @@
       "category": "Juice",
       "unit": "L",
       "yield_pct": 100.0,
-      "our_best_price": 35.58,
-      "record_price": 35.53,
+      "our_best_price": 35.62,
+      "record_price": 35.62,
       "ref_source": "butik",
       "history": [
-        {
-          "date": "2026-12-04",
-          "supplier": "ICA Supermarket",
-          "price_net": 56.46,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-29",
-          "supplier": "Lidl Rågsved",
-          "price_net": 35.53,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-29",
-          "supplier": "Lidl Rågsved",
-          "price_net": 142.11,
-          "unit": "st"
-        },
-        {
-          "date": "2026-10-11",
-          "supplier": "Lidl Rågsved",
-          "price_net": 35.62,
-          "unit": "L"
-        },
-        {
-          "date": "2026-10-11",
-          "supplier": "Lidl Rågsved",
-          "price_net": 35.53,
-          "unit": "L"
-        },
         {
           "date": "2026-08-29",
           "supplier": "Lidl Rågsved",
@@ -3474,57 +3354,57 @@
       "category": "Mejeri & Ägg",
       "unit": "L",
       "yield_pct": 100.0,
-      "our_best_price": 17.1,
+      "our_best_price": 13.84,
       "record_price": 10.0,
       "ref_source": "butik",
       "history": [
         {
-          "date": "2026-12-08",
+          "date": "2026-10-21",
           "supplier": "Lidl Rågsved",
           "price_net": 14.62,
           "unit": "L"
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-10-14",
           "supplier": "Lidl Rågsved",
           "price_net": 14.62,
           "unit": "L"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-10-10",
           "supplier": "Lidl Rågsved",
           "price_net": 14.62,
           "unit": "L"
         },
         {
-          "date": "2026-11-30",
-          "supplier": "ICA Supermarket",
-          "price_net": 21.37,
+          "date": "2026-10-07",
+          "supplier": "Lidl Rågsved",
+          "price_net": 14.62,
+          "unit": "L"
+        },
+        {
+          "date": "2026-09-26",
+          "supplier": "Lidl",
+          "price_net": 14.62,
+          "unit": "L"
+        },
+        {
+          "date": "2026-09-26",
+          "supplier": "Lidl",
+          "price_net": 43.87,
           "unit": "st"
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-09-23",
           "supplier": "Lidl Rågsved",
           "price_net": 14.62,
           "unit": "L"
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-09-12",
           "supplier": "Lidl Rågsved",
           "price_net": 14.62,
           "unit": "L"
-        },
-        {
-          "date": "2026-11-22",
-          "supplier": "Lidl",
-          "price_net": 13.42,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-22",
-          "supplier": "Lidl",
-          "price_net": 174.43,
-          "unit": "st"
         }
       ]
     },
@@ -3534,27 +3414,9 @@
       "unit": "L",
       "yield_pct": 100.0,
       "our_best_price": 29.9,
-      "record_price": 25.85,
+      "record_price": 29.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-10",
-          "supplier": "Lidl Rågsved",
-          "price_net": 25.85,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-11",
-          "supplier": "Lidl Rågsved",
-          "price_net": 32.27,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-11",
-          "supplier": "Lidl Rågsved",
-          "price_net": 38.77,
-          "unit": "st"
-        },
         {
           "date": "2026-10-14",
           "supplier": "Lidl Rågsved",
@@ -3620,49 +3482,49 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-11",
+          "date": "2026-10-21",
           "supplier": "Lidl Rågsved",
           "price_net": 12.01,
           "unit": "L"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-10-10",
           "supplier": "Lidl Rågsved",
           "price_net": 12.01,
           "unit": "L"
         },
         {
-          "date": "2026-11-26",
-          "supplier": "Lidl Rågsved",
-          "price_net": 12.01,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-22",
-          "supplier": "Lidl",
-          "price_net": 12.01,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-22",
-          "supplier": "Lidl",
-          "price_net": 240.1,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-18",
-          "supplier": "Lidl Rågsved",
-          "price_net": 12.01,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-11",
+          "date": "2026-10-07",
           "supplier": "Lidl Rågsved",
           "price_net": 12.0,
           "unit": "L"
         },
         {
-          "date": "2026-10-28",
+          "date": "2026-10-04",
+          "supplier": "Lidl Rågsved",
+          "price_net": 12.0,
+          "unit": "L"
+        },
+        {
+          "date": "2026-09-26",
+          "supplier": "Lidl",
+          "price_net": 12.0,
+          "unit": "L"
+        },
+        {
+          "date": "2026-09-26",
+          "supplier": "Lidl",
+          "price_net": 336.13,
+          "unit": "st"
+        },
+        {
+          "date": "2026-09-23",
+          "supplier": "Lidl Rågsved",
+          "price_net": 12.0,
+          "unit": "L"
+        },
+        {
+          "date": "2026-09-16",
           "supplier": "Lidl Rågsved",
           "price_net": 12.0,
           "unit": "L"
@@ -3675,56 +3537,56 @@
       "unit": "kg",
       "yield_pct": 100.0,
       "our_best_price": 10.93,
-      "record_price": 10.93,
+      "record_price": 10.9,
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-11",
+          "date": "2026-10-14",
           "supplier": "Lidl Rågsved",
-          "price_net": 19.55,
+          "price_net": 14.68,
+          "unit": "st"
+        },
+        {
+          "date": "2026-10-14",
+          "supplier": "Lidl Rågsved",
+          "price_net": 15.66,
+          "unit": "st"
+        },
+        {
+          "date": "2026-10-14",
+          "supplier": "Lidl Rågsved",
+          "price_net": 22.8,
+          "unit": "st"
+        },
+        {
+          "date": "2026-10-11",
+          "supplier": "Lidl Rågsved",
+          "price_net": 14.15,
+          "unit": "st"
+        },
+        {
+          "date": "2026-10-11",
+          "supplier": "Lidl Rågsved",
+          "price_net": 19.86,
           "unit": "kg"
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-10-10",
           "supplier": "Lidl Rågsved",
-          "price_net": 33.56,
+          "price_net": 17.02,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-07",
+          "supplier": "Lidl Rågsved",
+          "price_net": 22.43,
           "unit": "st"
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-10-07",
           "supplier": "Lidl Rågsved",
-          "price_net": 32.34,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-11",
-          "supplier": "Lidl Rågsved",
-          "price_net": 23.1,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-10",
-          "supplier": "Lidl Rågsved",
-          "price_net": 16.33,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-06",
-          "supplier": "Willys Älvsjö",
-          "price_net": 20.95,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-01",
-          "supplier": "Lidl Rågsved",
-          "price_net": 18.33,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-01",
-          "supplier": "Lidl Rågsved",
-          "price_net": 22.9,
-          "unit": "st"
+          "price_net": 19.22,
+          "unit": "kg"
         }
       ]
     },
@@ -3734,43 +3596,31 @@
       "unit": "kg",
       "yield_pct": 100.0,
       "our_best_price": 18.0,
-      "record_price": 9.0,
+      "record_price": 8.73,
       "ref_source": "grossist",
       "history": [
         {
           "date": "2026-10-10",
           "supplier": "Lidl Rågsved",
-          "price_net": 26.78,
+          "price_net": 8.93,
           "unit": "kg"
         },
         {
           "date": "2026-10-10",
           "supplier": "Lidl Rågsved",
-          "price_net": 23.78,
+          "price_net": 9.51,
           "unit": "kg"
         },
         {
           "date": "2026-10-07",
           "supplier": "Lidl Rågsved",
-          "price_net": 20.68,
+          "price_net": 9.19,
           "unit": "kg"
         },
         {
           "date": "2026-10-07",
           "supplier": "Lidl Rågsved",
-          "price_net": 21.69,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-09-26",
-          "supplier": "Lidl Rågsved",
-          "price_net": 23.49,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-09-26",
-          "supplier": "Lidl Rågsved",
-          "price_net": 23.49,
+          "price_net": 9.64,
           "unit": "kg"
         },
         {
@@ -3784,6 +3634,18 @@
           "supplier": "Lidl",
           "price_net": 9.49,
           "unit": "kg"
+        },
+        {
+          "date": "2026-09-26",
+          "supplier": "Lidl",
+          "price_net": 90.02,
+          "unit": "st"
+        },
+        {
+          "date": "2026-09-26",
+          "supplier": "Lidl",
+          "price_net": 104.35,
+          "unit": "st"
         }
       ]
     },
@@ -3793,55 +3655,55 @@
       "unit": "kg",
       "yield_pct": 100.0,
       "our_best_price": 7.2,
-      "record_price": 5.64,
+      "record_price": 6.51,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-10",
-          "supplier": "Lidl Rågsved",
-          "price_net": 5.64,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-06",
-          "supplier": "Willys Älvsjö",
-          "price_net": 15.29,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-06",
-          "supplier": "Willys Älvsjö",
-          "price_net": 11.59,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-04",
-          "supplier": "Hemköp",
-          "price_net": 16.75,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-04",
-          "supplier": "Hemköp",
-          "price_net": 5.68,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-02",
-          "supplier": "ICA Supermarket",
-          "price_net": 10.05,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-24",
-          "supplier": "Lidl Rågsved",
-          "price_net": 10.7,
-          "unit": "st"
-        },
         {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 16.5,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-21",
+          "supplier": "Lidl Rågsved",
+          "price_net": 13.56,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-07",
+          "supplier": "Lidl Rågsved",
+          "price_net": 15.82,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-07",
+          "supplier": "Lidl Rågsved",
+          "price_net": 11.45,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-10-07",
+          "supplier": "Lidl Rågsved",
+          "price_net": 11.3,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Lidl Rågsved",
+          "price_net": 19.82,
+          "unit": "st"
+        },
+        {
+          "date": "2026-09-16",
+          "supplier": "Lidl Rågsved",
+          "price_net": 21.94,
+          "unit": "st"
+        },
+        {
+          "date": "2026-09-07",
+          "supplier": "Nya Greenish AB",
+          "price_net": 7.2,
           "unit": "kg"
         }
       ]
@@ -3915,9 +3777,9 @@
           "unit": "st"
         },
         {
-          "date": "2026-09-18",
+          "date": "2026-09-12",
           "supplier": "Hemköp",
-          "price_net": 42.45,
+          "price_net": 18.87,
           "unit": "st"
         }
       ]
@@ -3944,28 +3806,10 @@
       "category": "Olja & Bas",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 118.6,
+      "our_best_price": 28.54,
       "record_price": 28.21,
       "ref_source": "butik",
       "history": [
-        {
-          "date": "2026-11-18",
-          "supplier": "Willys Älvsjö",
-          "price_net": 28.21,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-31",
-          "supplier": "Willys Älvsjö",
-          "price_net": 282.08,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-25",
-          "supplier": "Willys Älvsjö",
-          "price_net": 225.66,
-          "unit": "kg"
-        },
         {
           "date": "2026-08-30",
           "supplier": "Willys Älvsjö",
@@ -3995,56 +3839,38 @@
       "category": "Kött & Fågel",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 51.9,
-      "record_price": 51.9,
+      "our_best_price": 53.9,
+      "record_price": 53.9,
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-11-26",
+          "date": "2026-09-12",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 74.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-12",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 74.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-09-12",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 74.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-26",
           "supplier": "Madam Hong Import Export",
-          "price_net": 51.9,
+          "price_net": 53.9,
           "unit": "kg"
         },
         {
-          "date": "2026-10-27",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 117.36,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 120.61,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 110.88,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 118.44,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-09-12",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 74.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-09-12",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 74.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-09-12",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 74.9,
+          "date": "2026-08-07",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 53.9,
           "unit": "kg"
         }
       ]
@@ -4058,18 +3884,6 @@
       "record_price": 21.98,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-18",
-          "supplier": "Willys Älvsjö",
-          "price_net": 31.98,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-28",
-          "supplier": "Lidl Rågsved",
-          "price_net": 32.03,
-          "unit": "st"
-        },
         {
           "date": "2026-09-26",
           "supplier": "Axfood Snabbgross AB",
@@ -4095,69 +3909,20 @@
       "category": "Förbrukning & Emballage",
       "unit": "st",
       "yield_pct": 100.0,
-      "our_best_price": 8.0,
-      "record_price": 8.0,
-      "ref_source": "butik",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "supplier": "ÖoB",
-          "price_net": 8.0,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-01",
-          "supplier": "ÖoB",
-          "price_net": 8.0,
-          "unit": "st"
-        },
-        {
-          "date": "2026-10-07",
-          "supplier": "ÖoB",
-          "price_net": 8.0,
-          "unit": "st"
-        }
-      ]
+      "our_best_price": 1.1,
+      "record_price": 0.94,
+      "ref_source": "riktpris",
+      "history": []
     },
     "handdiskmedel": {
       "name": "Handdiskmedel",
       "category": "Förbrukning & Emballage",
       "unit": "L",
       "yield_pct": 100.0,
-      "our_best_price": 16.91,
+      "our_best_price": 16.38,
       "record_price": 15.25,
       "ref_source": "butik",
       "history": [
-        {
-          "date": "2026-11-29",
-          "supplier": "Lidl Rågsved",
-          "price_net": 16.74,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-29",
-          "supplier": "Lidl Rågsved",
-          "price_net": 133.92,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-22",
-          "supplier": "Lidl",
-          "price_net": 17.52,
-          "unit": "L"
-        },
-        {
-          "date": "2026-11-22",
-          "supplier": "Lidl",
-          "price_net": 157.68,
-          "unit": "st"
-        },
-        {
-          "date": "2026-10-11",
-          "supplier": "Lidl Rågsved",
-          "price_net": 17.52,
-          "unit": "L"
-        },
         {
           "date": "2026-10-11",
           "supplier": "Lidl Rågsved",
@@ -4210,44 +3975,14 @@
       "category": "Kött & Fågel",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 45.0,
-      "record_price": 45.0,
+      "our_best_price": 48.9,
+      "record_price": 48.9,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-26",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 45.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-25",
-          "supplier": "CN Food Trading Stockholm AB",
-          "price_net": 49.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-18",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 45.0,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-06",
-          "supplier": "Sinli Trading AB",
-          "price_net": 47.0,
-          "unit": "kg"
-        },
         {
           "date": "2026-10-30",
           "supplier": "Madam Hong Import Export",
           "price_net": 48.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Sinli Trading AB",
-          "price_net": 47.9,
           "unit": "kg"
         },
         {
@@ -4260,6 +3995,24 @@
           "date": "2026-08-25",
           "supplier": "CT Food Stockholm AB",
           "price_net": 49.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-11",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 49.9,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-08-10",
+          "supplier": "Willys Älvsjö",
+          "price_net": 90.47,
+          "unit": "kg"
+        },
+        {
+          "date": "2026-07-30",
+          "supplier": "Madam Hong Import Export",
+          "price_net": 48.9,
           "unit": "kg"
         }
       ]
@@ -4292,34 +4045,10 @@
       "category": "Kött & Fågel",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 167.92,
+      "our_best_price": 71.93,
       "record_price": 58.85,
-      "ref_source": "grossist",
+      "ref_source": "butik",
       "history": [
-        {
-          "date": "2026-12-02",
-          "supplier": "ICA Supermarket",
-          "price_net": 114.72,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-30",
-          "supplier": "ICA Supermarket",
-          "price_net": 86.04,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-28",
-          "supplier": "Lidl Rågsved",
-          "price_net": 84.79,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-27",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 167.92,
-          "unit": "kg"
-        },
         {
           "date": "2026-09-21",
           "supplier": "Lidl Medborgarplatsen",
@@ -4343,6 +4072,12 @@
           "supplier": "Willys Älvsjö",
           "price_net": 58.85,
           "unit": "kg"
+        },
+        {
+          "date": "2026-08-10",
+          "supplier": "Willys Älvsjö",
+          "price_net": 58.85,
+          "unit": "kg"
         }
       ]
     },
@@ -4355,36 +4090,6 @@
       "record_price": 1.32,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-06",
-          "supplier": "ÖoB",
-          "price_net": 31.2,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-04",
-          "supplier": "ICA Supermarket",
-          "price_net": 7.33,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-29",
-          "supplier": "Lidl Rågsved",
-          "price_net": 1.8,
-          "unit": "st"
-        },
-        {
-          "date": "2026-11-29",
-          "supplier": "Lidl Rågsved",
-          "price_net": 71.84,
-          "unit": "st"
-        },
-        {
-          "date": "2026-10-11",
-          "supplier": "Lidl Rågsved",
-          "price_net": 1.91,
-          "unit": "st"
-        },
         {
           "date": "2026-09-12",
           "supplier": "Lidl Rågsved",
@@ -4402,6 +4107,24 @@
           "supplier": "Axfood Snabbgross AB",
           "price_net": 2.49,
           "unit": "st"
+        },
+        {
+          "date": "2026-08-11",
+          "supplier": "Axfood Snabbgross AB",
+          "price_net": 2.48,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-08",
+          "supplier": "Lidl Rågsved",
+          "price_net": 1.8,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-08",
+          "supplier": "Lidl Rågsved",
+          "price_net": 1.32,
+          "unit": "st"
         }
       ]
     },
@@ -4414,12 +4137,6 @@
       "record_price": 19.88,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-11-26",
-          "supplier": "Spendrups Bryggeri AB",
-          "price_net": 30.88,
-          "unit": "st"
-        },
         {
           "date": "2026-10-15",
           "supplier": "Spendrups Bryggeri AB",
@@ -4434,6 +4151,12 @@
         },
         {
           "date": "2026-09-03",
+          "supplier": "Spendrups Bryggeri AB",
+          "price_net": 30.88,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-13",
           "supplier": "Spendrups Bryggeri AB",
           "price_net": 30.88,
           "unit": "st"
@@ -4462,12 +4185,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-11-26",
-          "supplier": "Spendrups Bryggeri AB",
-          "price_net": 27.2,
-          "unit": "st"
-        },
-        {
           "date": "2026-10-15",
           "supplier": "Spendrups Bryggeri AB",
           "price_net": 27.2,
@@ -4481,6 +4198,12 @@
         },
         {
           "date": "2026-09-03",
+          "supplier": "Spendrups Bryggeri AB",
+          "price_net": 27.2,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-13",
           "supplier": "Spendrups Bryggeri AB",
           "price_net": 27.2,
           "unit": "st"
@@ -4515,12 +4238,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-11-26",
-          "supplier": "Spendrups Bryggeri AB",
-          "price_net": 26.77,
-          "unit": "st"
-        },
-        {
           "date": "2026-10-15",
           "supplier": "Spendrups Bryggeri AB",
           "price_net": 26.77,
@@ -4534,6 +4251,12 @@
         },
         {
           "date": "2026-09-03",
+          "supplier": "Spendrups Bryggeri AB",
+          "price_net": 26.77,
+          "unit": "st"
+        },
+        {
+          "date": "2026-08-13",
           "supplier": "Spendrups Bryggeri AB",
           "price_net": 26.77,
           "unit": "st"
@@ -4609,22 +4332,10 @@
       "category": "Alkohol",
       "unit": "st",
       "yield_pct": 100.0,
-      "our_best_price": 4.49,
+      "our_best_price": 3.5,
       "record_price": 3.5,
       "ref_source": "grossist",
       "history": [
-        {
-          "date": "2026-12-04",
-          "supplier": "ÖoB",
-          "price_net": 4.14,
-          "unit": "st"
-        },
-        {
-          "date": "2026-10-31",
-          "supplier": "Axfood Snabbgross AB",
-          "price_net": 4.49,
-          "unit": "st"
-        },
         {
           "date": "2026-09-26",
           "supplier": "Axfood Snabbgross AB",
@@ -4705,24 +4416,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 21.5,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-26",
-          "supplier": "Mat Dax Hagsätra",
-          "price_net": 18.87,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-24",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 21.5,
-          "unit": "kg"
-        },
-        {
           "date": "2026-10-12",
           "supplier": "Nya Greenish AB",
           "price_net": 16.0,
@@ -4764,12 +4457,6 @@
       "ref_source": "grossist",
       "history": [
         {
-          "date": "2026-11-24",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 23.9,
-          "unit": "kg"
-        },
-        {
           "date": "2026-08-31",
           "supplier": "Nya Greenish AB",
           "price_net": 16.0,
@@ -4804,60 +4491,909 @@
       "category": "Frukt & Grönt",
       "unit": "kg",
       "yield_pct": 100.0,
-      "our_best_price": 34.9,
+      "our_best_price": 28.21,
       "record_price": 28.21,
-      "ref_source": "grossist",
+      "ref_source": "butik",
       "history": [
         {
-          "date": "2026-12-11",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 34.9,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-10",
+          "date": "2026-10-14",
           "supplier": "Lidl Rågsved",
-          "price_net": 53.82,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-09",
-          "supplier": "ICA Supermarket",
-          "price_net": 50.44,
-          "unit": "st"
-        },
-        {
-          "date": "2026-12-08",
-          "supplier": "Madam Hong Import Export",
-          "price_net": 34.9,
+          "price_net": 28.21,
           "unit": "kg"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-09-18",
           "supplier": "Hemköp",
-          "price_net": 40.98,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-12-02",
-          "supplier": "ICA Supermarket",
-          "price_net": 67.28,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-11-18",
-          "supplier": "Lidl Rågsved",
-          "price_net": 37.55,
-          "unit": "kg"
-        },
-        {
-          "date": "2026-10-25",
-          "supplier": "Willys Älvsjö",
-          "price_net": 42.36,
+          "price_net": 37.69,
           "unit": "st"
         }
       ]
     }
   },
-  "manual_campaigns": []
+  "manual_campaigns": [
+    {
+      "id": "man_31557",
+      "slug": "champinjoner",
+      "canonical_name": "Champinjoner (Färska)",
+      "category": "Frukt & Grönt",
+      "store_name": "Snabbgross",
+      "heading": "Champinjoner 3 kg à . Polen/Litauen",
+      "description": "/st",
+      "price_gross_sek": 95.08,
+      "norm_qty": 3.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 29.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31558",
+      "slug": "flaskkarre",
+      "canonical_name": "Fläskkarré",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Fläskkarré Ca 2,7 kg. Kylt. Tyskland. Westfleisch Ord.pris:",
+      "description": "/kg",
+      "price_gross_sek": 68.79,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 64.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31560",
+      "slug": "flask_kotlett_ribs",
+      "canonical_name": "Fläskkotlett & Spareribs",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Fläsksida Ca 4 kg. Kylt. Sverige. Dalsjöfors Ord.pris:",
+      "description": "/kg",
+      "price_gross_sek": 79.39,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 74.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31564",
+      "slug": "notkott_stek",
+      "canonical_name": "Nötkött (Oxinnanlår / Ryggbiff)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Entrecote Ca 3-4 kg. Kylt. Sverige. Scan Ord.pris:",
+      "description": "",
+      "price_gross_sek": 412.34,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 389.0,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31565",
+      "slug": "notkott_stek",
+      "canonical_name": "Nötkött (Oxinnanlår / Ryggbiff)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Ryggbiff Ca 3-4 kg. Kylt. Sverige. Scan Ord.pris:",
+      "description": "",
+      "price_gross_sek": 412.34,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 389.0,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31568",
+      "slug": "notkott_stek",
+      "canonical_name": "Nötkött (Oxinnanlår / Ryggbiff)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Rostbiff Ca 2 kg. Med sky. EU. Lithells Ord.pris:",
+      "description": "169 90 | /kg",
+      "price_gross_sek": 242.74,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 229.0,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31571",
+      "slug": "gradde",
+      "canonical_name": "Vispgrädde & Matgrädde",
+      "category": "Mejeri & Ägg",
+      "store_name": "Snabbgross",
+      "heading": "Vispgrädde Laktosfri.1 l. 36%. Arla Pro Ord.pris:",
+      "description": "LF",
+      "price_gross_sek": 74.09,
+      "norm_qty": 1.0,
+      "norm_unit": "L",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 69.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31586",
+      "slug": "kycklingvingar",
+      "canonical_name": "Kycklingvingar",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Kycklingvingar 2 kg. Fryst. Utan spets. Lönneberga Ord.pris:",
+      "description": "",
+      "price_gross_sek": 74.09,
+      "norm_qty": 2.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 34.95,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31587",
+      "slug": "kycklinglar",
+      "canonical_name": "Kycklinglårfilé (Urbenad)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Panerad kycklinglårfilé 2,5 kg. Fryst. Gastrino Ord.pris:",
+      "description": "/st",
+      "price_gross_sek": 264.89,
+      "norm_qty": 2.5,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 99.96,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31594",
+      "slug": "sidflask_bacon",
+      "canonical_name": "Sidfläsk & Bacon",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Stekfläsk 1,2 kg. Fåddman Ord.pris:",
+      "description": "/st",
+      "price_gross_sek": 79.39,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 74.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31597",
+      "slug": "notkott_stek",
+      "canonical_name": "Nötkött (Oxinnanlår / Ryggbiff)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Rostbiff grillad skivad Ca 1,4 kg. Charkfood Ord.pris:",
+      "description": "/kg | /kg",
+      "price_gross_sek": 263.94,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 249.0,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31602",
+      "slug": "champinjoner",
+      "canonical_name": "Champinjoner (Färska)",
+      "category": "Frukt & Grönt",
+      "store_name": "Snabbgross",
+      "heading": "Champinjoner 3 kg à . Polen/Litauen",
+      "description": "29 90 | /kg",
+      "price_gross_sek": 95.08,
+      "norm_qty": 3.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 29.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31614",
+      "slug": "ketchup",
+      "canonical_name": "Ketchup",
+      "category": "Såser & Konserver",
+      "store_name": "Snabbgross",
+      "heading": "Ketchup 5 kg. Johnny’S Ord.pris:",
+      "description": "",
+      "price_gross_sek": 137.69,
+      "norm_qty": 5.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 25.98,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31617",
+      "slug": "socker_25kg",
+      "canonical_name": "Strösocker",
+      "category": "Olja & Bas",
+      "store_name": "Snabbgross",
+      "heading": "Strösocker 10 kg. Dansukker Ord.pris:",
+      "description": "",
+      "price_gross_sek": 105.89,
+      "norm_qty": 10.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 9.99,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31627",
+      "slug": "jasminris",
+      "canonical_name": "Jasminris",
+      "category": "Ris",
+      "store_name": "Snabbgross",
+      "heading": "Ris 5 kg. Jasmin. Gastrino Ord.pris:",
+      "description": "/st",
+      "price_gross_sek": 127.09,
+      "norm_qty": 5.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 23.98,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31648",
+      "slug": "pripps_lattol_33cl",
+      "canonical_name": "Pripps Blå Lättöl 2,2% 33cl",
+      "category": "Alkohol",
+      "store_name": "Snabbgross",
+      "heading": "Lättöl 24x33 cl à  exkl pant. 2,2%. Pripps Blå Ord.pris: /pl",
+      "description": "78 00 | /st +pant | /pl +pant",
+      "price_gross_sek": 3.45,
+      "norm_qty": 1.0,
+      "norm_unit": "st",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 3.25,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31650",
+      "slug": "sidflask_bacon",
+      "canonical_name": "Sidfläsk & Bacon",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Stekfläsk 1,2 kg. Fåddman Ord.pris:",
+      "description": "/st +pant",
+      "price_gross_sek": 79.39,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 74.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31653",
+      "slug": "socker_25kg",
+      "canonical_name": "Strösocker",
+      "category": "Olja & Bas",
+      "store_name": "Snabbgross",
+      "heading": "Strösocker 10 kg. Dansukker Ord.pris:",
+      "description": "/st",
+      "price_gross_sek": 105.89,
+      "norm_qty": 10.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 9.99,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31655",
+      "slug": "lask_vatten_33cl",
+      "canonical_name": "Läsk 33cl (Coca-Cola, Fanta, Sprite, Pepsi)",
+      "category": "Läsk",
+      "store_name": "Snabbgross",
+      "heading": "Läsk 20x33 cl à  exkl pant. Pepsi, Zingo, 7Up, Pommac & Mountain Dew. Carlsberg Ord.pris: /pl",
+      "description": "",
+      "price_gross_sek": 4.19,
+      "norm_qty": 1.0,
+      "norm_unit": "st",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 3.95,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31656",
+      "slug": "flask_kotlett_ribs",
+      "canonical_name": "Fläskkotlett & Spareribs",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "st Fläskkotlett Ca 4 kg. Kylt. Tyskland. Westfleisch Ord.pris:",
+      "description": "Läsk 20x33 cl à 3,95/st exkl pant. Pepsi, Zingo, 7Up, Pommac & Mountain Dew. Carlsberg Ord.pris: 108,00/pl",
+      "price_gross_sek": 63.49,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 59.9,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31658",
+      "slug": "notkott_stek",
+      "canonical_name": "Nötkött (Oxinnanlår / Ryggbiff)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Entrecote & ryggbiff Ca 4 kg. Kylt. Sverige. Dalsjöfors Ord.pris:",
+      "description": "",
+      "price_gross_sek": 380.54,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 359.0,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31660",
+      "slug": "flask_kotlett_ribs",
+      "canonical_name": "Fläskkotlett & Spareribs",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Fläskkotlett Ca 4 kg. Kylt. Tyskland. Westfleisch Ord.pris:",
+      "description": "",
+      "price_gross_sek": 63.49,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 59.9,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31669",
+      "slug": "notkott_stek",
+      "canonical_name": "Nötkött (Oxinnanlår / Ryggbiff)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Skivad ryggbiff med kappa 3X200g. Fryst. Grassfed. Mörat. Irland. Stockmans Ord.pris:",
+      "description": "",
+      "price_gross_sek": 157.94,
+      "norm_qty": 0.2,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 745.0,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31671",
+      "slug": "vannamei_rakor",
+      "canonical_name": "Vannamei- & Tigerräkor (Frysta)",
+      "category": "Fisk & Skaldjur",
+      "store_name": "Snabbgross",
+      "heading": "Vannameiräkor 16/20 800 g. Fryst. ASC. Miramar Ord.pris:",
+      "description": "",
+      "price_gross_sek": 200.34,
+      "norm_qty": 0.8,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 295.31,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31672",
+      "slug": "vannamei_rakor",
+      "canonical_name": "Vannamei- & Tigerräkor (Frysta)",
+      "category": "Fisk & Skaldjur",
+      "store_name": "Snabbgross",
+      "heading": "Vannameiräkor 26/30 800 g. Fryst. ASC. Miramar Ord.pris:",
+      "description": "479 90",
+      "price_gross_sek": 179.14,
+      "norm_qty": 0.8,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 264.06,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31674",
+      "slug": "gradde",
+      "canonical_name": "Vispgrädde & Matgrädde",
+      "category": "Mejeri & Ägg",
+      "store_name": "Snabbgross",
+      "heading": "Mat & Visp 1 liter. Laktosfri. 33%. Millac Gold Ord.pris:",
+      "description": "",
+      "price_gross_sek": 42.29,
+      "norm_qty": 1.0,
+      "norm_unit": "L",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 39.9,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31675",
+      "slug": "gradde",
+      "canonical_name": "Vispgrädde & Matgrädde",
+      "category": "Mejeri & Ägg",
+      "store_name": "Snabbgross",
+      "heading": "Matlagningsgrädde 1 liter. Laktosfri. 15%. Millac Cooking Ord.pris:",
+      "description": "LF LF",
+      "price_gross_sek": 31.69,
+      "norm_qty": 1.0,
+      "norm_unit": "L",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 29.9,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31686",
+      "slug": "sidflask_bacon",
+      "canonical_name": "Sidfläsk & Bacon",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Bacon tärnat 500 g. Prime Patrol Ord.pris:",
+      "description": "",
+      "price_gross_sek": 42.29,
+      "norm_qty": 0.5,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 79.8,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31713",
+      "slug": "ketchup",
+      "canonical_name": "Ketchup",
+      "category": "Såser & Konserver",
+      "store_name": "Snabbgross",
+      "heading": "Ketchup 950 g. Johnny’S Ord.pris:",
+      "description": "",
+      "price_gross_sek": 31.69,
+      "norm_qty": 0.95,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 31.47,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31716",
+      "slug": "lok",
+      "canonical_name": "Gul lök & Purjolök",
+      "category": "Frukt & Grönt",
+      "store_name": "Snabbgross",
+      "heading": "Gul lök 10 kg à /säck. Sverige",
+      "description": "5 90 | /kg",
+      "price_gross_sek": 62.54,
+      "norm_qty": 10.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 5.9,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31721",
+      "slug": "jasminris",
+      "canonical_name": "Jasminris",
+      "category": "Ris",
+      "store_name": "Snabbgross",
+      "heading": "Basmatiris 20 kg. Indian Star Ord.pris:",
+      "description": "",
+      "price_gross_sek": 528.94,
+      "norm_qty": 20.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 24.95,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31729",
+      "slug": "majonnas_sasbas",
+      "canonical_name": "Majonnäs & Såsbas (10L)",
+      "category": "Såser & Konserver",
+      "store_name": "Snabbgross",
+      "heading": "Såsbas 10 l. Gastrino Ord.pris:",
+      "description": "",
+      "price_gross_sek": 286.09,
+      "norm_qty": 10.0,
+      "norm_unit": "L",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 26.99,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31746",
+      "slug": "lask_vatten_33cl",
+      "canonical_name": "Läsk 33cl (Coca-Cola, Fanta, Sprite, Pepsi)",
+      "category": "Läsk",
+      "store_name": "Snabbgross",
+      "heading": "Läsk 20x33 cl à  exkl pant. Pepsi, Zingo, 7Up, Pommac & Mountain Dew. Carlsberg Ord.pris: /pl",
+      "description": "",
+      "price_gross_sek": 4.19,
+      "norm_qty": 1.0,
+      "norm_unit": "st",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 3.95,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31753",
+      "slug": "gradde",
+      "canonical_name": "Vispgrädde & Matgrädde",
+      "category": "Mejeri & Ägg",
+      "store_name": "Snabbgross",
+      "heading": "Mat & Visp 1 liter. Laktosfri. 33%. Millac Gold Ord.pris:  32 90",
+      "description": "/st",
+      "price_gross_sek": 42.29,
+      "norm_qty": 1.0,
+      "norm_unit": "L",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 39.9,
+      "max_limit_note": "",
+      "valid_until": "2026-12-14",
+      "image_url": ""
+    },
+    {
+      "id": "man_31758",
+      "slug": "norrlands_guld_50cl",
+      "canonical_name": "Norrlands Guld Export 5,3% 50cl",
+      "category": "Alkohol",
+      "store_name": "Snabbgross",
+      "heading": "Starköl 15x50 cl à 178,5/back exkl pant. 5,3%. Norrlands Guld Ord.pris:",
+      "description": "",
+      "price_gross_sek": 15.79,
+      "norm_qty": 1.0,
+      "norm_unit": "st",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 14.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31760",
+      "slug": "flaskfars",
+      "canonical_name": "Fläskfärs & Blandfärs",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Blandfärs 2,5 kg. Kylt. Irland/Danmark. Gastrino Ord.pris:",
+      "description": "",
+      "price_gross_sek": 89.0,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 83.96,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31761",
+      "slug": "flaskfars_notfars",
+      "canonical_name": "Nötfärs & Köttfärs",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Nötfärs 2,5 kg. Kylt. Irland. Gastrino Ord.pris:",
+      "description": "/kg",
+      "price_gross_sek": 122.92,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 115.96,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31764",
+      "slug": "kycklingfile",
+      "canonical_name": "Kycklingfilé / Bröstfilé",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Färdiggrillad kycklingbröstfilé 2,5 kg. Fryst. Gastrino Ord.pris:",
+      "description": "/st | /st",
+      "price_gross_sek": 264.89,
+      "norm_qty": 2.5,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 99.96,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31765",
+      "slug": "kycklingfile",
+      "canonical_name": "Kycklingfilé / Bröstfilé",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Kycklingbröstfilé 5 kg. Fryst. Danmark. Rose Poultry Ord.pris:",
+      "description": "",
+      "price_gross_sek": 73.99,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 69.8,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31767",
+      "slug": "kycklinglar",
+      "canonical_name": "Kycklinglårfilé (Urbenad)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Panerad kycklinglårfilé 2,5 kg. Fryst. Gastrino Ord.pris:",
+      "description": "",
+      "price_gross_sek": 264.89,
+      "norm_qty": 2.5,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 99.96,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31768",
+      "slug": "flaskkarre",
+      "canonical_name": "Fläskkarré",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Fläskkarré Ca 2,2 kg. Fryst. Danmark. Danish Crown Ord.pris:",
+      "description": "",
+      "price_gross_sek": 58.19,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 54.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31769",
+      "slug": "notkott_stek",
+      "canonical_name": "Nötkött (Oxinnanlår / Ryggbiff)",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Skivad ryggbiff med kappa 3X200g. Fryst. Grassfed. Mörat. Irland. Stockmans Ord.pris:",
+      "description": "",
+      "price_gross_sek": 157.94,
+      "norm_qty": 0.2,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 745.0,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31790",
+      "slug": "sidflask_bacon",
+      "canonical_name": "Sidfläsk & Bacon",
+      "category": "Kött & Fågel",
+      "store_name": "Snabbgross",
+      "heading": "Stekfläsk 1,2 kg. Fåddman Ord.pris:",
+      "description": "",
+      "price_gross_sek": 79.39,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 74.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31803",
+      "slug": "jordnotter",
+      "canonical_name": "Jordnötter",
+      "category": "Olja & Bas",
+      "store_name": "Snabbgross",
+      "heading": "Jordnötter 1 kg. Rostade & Saltade. Exotic Snacks Ord.pris:",
+      "description": "39 90",
+      "price_gross_sek": 52.89,
+      "norm_qty": 1.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 49.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31806",
+      "slug": "jasminris",
+      "canonical_name": "Jasminris",
+      "category": "Ris",
+      "store_name": "Snabbgross",
+      "heading": "Jasminris 20 kg. Lotus Ord.pris:",
+      "description": "",
+      "price_gross_sek": 316.94,
+      "norm_qty": 20.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 14.95,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31807",
+      "slug": "jasminris",
+      "canonical_name": "Jasminris",
+      "category": "Ris",
+      "store_name": "Snabbgross",
+      "heading": "Sushiris 20 kg. Lotus Ord.pris:",
+      "description": "",
+      "price_gross_sek": 316.94,
+      "norm_qty": 20.0,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 14.95,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31810",
+      "slug": "rapsolja",
+      "canonical_name": "Rapsolja / Frityrolja",
+      "category": "Olja & Bas",
+      "store_name": "Snabbgross",
+      "heading": "Frityrolja 10 l. Gastrino Ord.pris:",
+      "description": "",
+      "price_gross_sek": 233.09,
+      "norm_qty": 10.0,
+      "norm_unit": "L",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 21.99,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31811",
+      "slug": "potatismjol_vetemjol",
+      "canonical_name": "Potatismjöl & Vetemjöl (Storsäck)",
+      "category": "Olja & Bas",
+      "store_name": "Snabbgross",
+      "heading": "Pizzamjöl 12,5 kg Nord Mills Ord.pris:",
+      "description": "",
+      "price_gross_sek": 137.69,
+      "norm_qty": 12.5,
+      "norm_unit": "kg",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 10.39,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31816",
+      "slug": "norrlands_guld_50cl",
+      "canonical_name": "Norrlands Guld Export 5,3% 50cl",
+      "category": "Alkohol",
+      "store_name": "Snabbgross",
+      "heading": "Starköl 15x50 cl à 178,5/back exkl pant. 5,3%. Norrlands Guld Ord.pris:",
+      "description": "",
+      "price_gross_sek": 15.79,
+      "norm_qty": 1.0,
+      "norm_unit": "st",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 14.9,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31817",
+      "slug": "granges_lattol_33cl",
+      "canonical_name": "Gränges Lättöl 2,1% 33cl",
+      "category": "Alkohol",
+      "store_name": "Snabbgross",
+      "heading": "Lättöl 20x33 cl à  exkl pant. 2,1%. Grängesberg Ord.pris: /pl",
+      "description": "",
+      "price_gross_sek": 3.71,
+      "norm_qty": 1.0,
+      "norm_unit": "st",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 3.5,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31819",
+      "slug": "lask_vatten_33cl",
+      "canonical_name": "Läsk 33cl (Coca-Cola, Fanta, Sprite, Pepsi)",
+      "category": "Läsk",
+      "store_name": "Snabbgross",
+      "heading": "Läsk 24x33 cl à /platta. Coca Cola, Fanta & Sprite Zero. Coca-Cola Ord.pris:",
+      "description": "",
+      "price_gross_sek": 241.43,
+      "norm_qty": 24.0,
+      "norm_unit": "st",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 9.49,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    },
+    {
+      "id": "man_31821",
+      "slug": "rapsolja",
+      "canonical_name": "Rapsolja / Frityrolja",
+      "category": "Olja & Bas",
+      "store_name": "Snabbgross",
+      "heading": "Frityrolja 10 l. Gastrino Ord.pris:  159 90",
+      "description": "Västervik & S:t Olof Gräddost 38 % Ca 5 kg. Maxköp 200 kg av vardera. Arla Pro Ord.pris: 68,90 /kg | /st",
+      "price_gross_sek": 233.09,
+      "norm_qty": 10.0,
+      "norm_unit": "L",
+      "vat_rate": 6.0,
+      "unit_price_net_sek": 21.99,
+      "max_limit_note": "",
+      "valid_until": "2026-11-30",
+      "image_url": ""
+    }
+  ]
 }
